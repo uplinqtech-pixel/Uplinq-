@@ -1,5 +1,5 @@
-<!doctype html><html><head><meta charset="utf-8"><link rel="preconnect" href="https://www.gstatic.com" crossorigin><link rel="preconnect" href="https://res.cloudinary.com"><link rel="modulepreload" href="https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js"><link rel="modulepreload" href="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js"><link rel="modulepreload" href="https://www.gstatic.com/firebasejs/10.14.1/firebase-database.js"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>VYBRION</title><meta name="theme-color" content="#07102b"><meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'none'; frame-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><style>
-:root{--bg:#08152E;--panel:#132746;--panel2:#1b3560;--purple:#2878FF;--pink:#00D9F5;--text:#ffffff;--muted:#A8B6CC;--line:#26406b}
+<!doctype html><html><head><meta charset="utf-8"><link rel="preconnect" href="https://www.gstatic.com" crossorigin><link rel="preconnect" href="https://res.cloudinary.com"><link rel="modulepreload" href="https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js"><link rel="modulepreload" href="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js"><link rel="modulepreload" href="https://www.gstatic.com/firebasejs/10.14.1/firebase-database.js"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>Zuvia</title><meta name="theme-color" content="#07102b"><meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'none'; frame-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><style>
+:root{--bg:#08152E;--panel:#132746;--panel2:#1b3560;--purple:#4F6BFF;--pink:#FF7A59;--text:#ffffff;--muted:#A8B6CC;--line:#26406b}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px system-ui,-apple-system,Segoe UI,sans-serif}
 header{position:sticky;top:0;z-index:5;background:#0d1f40ee;backdrop-filter:blur(10px);padding:13px 16px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}
 .brand{font-size:25px;font-weight:900;letter-spacing:1px;background:#a5c0ff;color:transparent;background-clip:text}
@@ -17,7 +17,7 @@ nav button.active{color:#fff;background:#0d1f40}
 .page{display:none}.page.active{display:block}.post{white-space:pre-wrap;line-height:1.45;margin:10px 0}
 .actions{display:flex;gap:8px;flex-wrap:wrap}.actions button{font-size:12px;padding:8px 10px}
 .mood{font-size:28px}.hidden{display:none!important}.notice{background:#0d1f40;border-left:3px solid var(--pink);padding:10px;border-radius:8px;color:#dce6ff;font-size:13px}
-.avatar{width:38px;height:38px;border-radius:50%;display:inline-grid;place-items:center;background:#2878FF;font-weight:900}
+.avatar{width:38px;height:38px;border-radius:50%;display:inline-grid;place-items:center;background:#4F6BFF;font-weight:900}
 .listitem{padding:10px 0;border-bottom:1px solid var(--line)}.muted{color:var(--muted)}.tag{font-size:11px;color:#c4d6ff}
 footer{text-align:center;color:var(--muted);font-size:11px;padding:18px}
 
@@ -32,7 +32,7 @@ footer{text-align:center;color:var(--muted);font-size:11px;padding:18px}
 .onboard-card{max-width:560px;margin:18px auto;background:#0d1f40;border:1px solid #324267;border-radius:22px;padding:20px}
 .onboard-title{font-size:25px;font-weight:900;color:#d8e4ff}
 .stepdots{display:flex;gap:6px;margin:14px 0}.stepdots i{height:5px;flex:1;border-radius:5px;background:#36425f}.stepdots i.on{background:#8aadff}
-#authScreen{min-height:100vh;align-items:center;justify-content:center}.hidden{display:none!important}.av{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none;display:inline-grid;place-items:center;background:#2878FF;font-weight:900;color:#fff}.av.big{width:96px;height:96px;font-size:34px}.pimg{width:100%;border-radius:12px;margin:8px 0;max-height:360px;object-fit:cover}.top{display:flex;gap:10px;align-items:center}.top>div{flex:1;min-width:0}a.u{color:#c2d4ff;font-weight:800}#toast{position:fixed;left:50%;transform:translateX(-50%);bottom:76px;background:#1c305f;border:1px solid #5470b0;padding:10px 14px;border-radius:12px;z-index:2000;display:none;max-width:90%}.bub{max-width:80%;padding:8px 11px;border-radius:14px;margin:4px 0;background:#0d1f40;word-break:break-word}.bub.me{margin-left:auto;background:#446ac4}.btn-s{padding:7px 10px;font-size:12px}html.light{filter:invert(1) hue-rotate(180deg)}html.light img,html.light .av{filter:invert(1) hue-rotate(180deg)}.storyc{flex:none;text-align:center;width:64px}.storyc .av{margin:0 auto 2px;border:2px solid #00D9F5}#storyNew,#storyView{position:fixed;inset:0;background:#000d;z-index:1600;align-items:center;justify-content:center;padding:16px}.vid{position:relative}
+#authScreen{min-height:100vh;align-items:center;justify-content:center}.hidden{display:none!important}.av{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none;display:inline-grid;place-items:center;background:#4F6BFF;font-weight:900;color:#fff}.av.big{width:96px;height:96px;font-size:34px}.pimg{width:100%;border-radius:12px;margin:8px 0;max-height:360px;object-fit:cover}.top{display:flex;gap:10px;align-items:center}.top>div{flex:1;min-width:0}a.u{color:#c2d4ff;font-weight:800}#toast{position:fixed;left:50%;transform:translateX(-50%);bottom:76px;background:#1c305f;border:1px solid #5470b0;padding:10px 14px;border-radius:12px;z-index:2000;display:none;max-width:90%}.bub{max-width:80%;padding:8px 11px;border-radius:14px;margin:4px 0;background:#0d1f40;word-break:break-word}.bub.me{margin-left:auto;background:#446ac4}.btn-s{padding:7px 10px;font-size:12px}html.light{filter:invert(1) hue-rotate(180deg)}html.light img,html.light .av{filter:invert(1) hue-rotate(180deg)}.storyc{flex:none;text-align:center;width:64px}.storyc .av{margin:0 auto 2px;border:2px solid #FF7A59}#storyNew,#storyView{position:fixed;inset:0;background:#000d;z-index:1600;align-items:center;justify-content:center;padding:16px}.vid{position:relative}
 #rlBox{position:fixed;top:0;left:0;right:0;bottom:var(--navh,52px);background:#000;overflow-y:scroll;scroll-snap-type:y mandatory;z-index:5;overscroll-behavior:contain}
 .reel{position:relative;height:100%;scroll-snap-align:start;scroll-snap-stop:always;background:#000;overflow:hidden}
 .reel video{width:100%;height:100%;object-fit:contain;background:#000;display:block}
@@ -51,9 +51,9 @@ footer{text-align:center;color:var(--muted);font-size:11px;padding:18px}
 #rcm.hidden{display:none}
 #rcl{flex:1;overflow-y:auto}.play{position:absolute;inset:0;display:grid;place-items:center;font-size:48px;color:#fff;text-shadow:0 2px 10px #000}nav button{min-width:0!important;font-size:10px!important;padding:8px 0!important}
 
-.lgBox{display:inline-block;vertical-align:middle;border-radius:27%;background:radial-gradient(circle at 80% 15%,#3f5f9a55,transparent 45%),#0d1f40;box-shadow:0 0 14px #2878FF55}
+.lgBox{display:inline-block;vertical-align:middle;border-radius:27%;background:radial-gradient(circle at 80% 15%,#3f9a7d55,transparent 45%),#0d1f40;box-shadow:0 0 14px #4F6BFF55}
 .brand{display:flex;align-items:center;gap:8px}
-.brand .lgBox{box-shadow:0 0 10px #2878FF66}
+.brand .lgBox{box-shadow:0 0 10px #4F6BFF66}
 button:active{transform:scale(.96)}button{transition:transform .08s}
 #streak{background:#0d1f40;color:#ffd7a8;border:1px solid #5a3d1f}
 #splashScreen{position:fixed;inset:0;z-index:3000;overflow:hidden;background:#0d1f40;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;transition:opacity .5s}
@@ -62,9 +62,9 @@ button:active{transform:scale(.96)}button{transition:transform .08s}
 @keyframes spBg{0%{transform:scale(1) rotate(0)}100%{transform:scale(1.25) rotate(14deg)}}
 #splashScreen .dot{position:absolute;width:6px;height:6px;border-radius:50%;background:#fff;opacity:0;animation:spDot 3.2s ease-in-out infinite}
 @keyframes spDot{0%{opacity:0;transform:translateY(20px) scale(.5)}40%{opacity:.9}100%{opacity:0;transform:translateY(-90px) scale(1.2)}}
-#splashScreen .logo{position:relative;width:132px;height:132px;border-radius:36px;background:radial-gradient(circle at 80% 15%,#3f5f9a66,transparent 45%),#0d1f40;box-shadow:0 0 0 2px #ffffff14,0 0 70px #2878FFaa;animation:spPop 1s cubic-bezier(.2,1.4,.4,1) .2s both,spGlow 2.6s ease-in-out 1.4s infinite}
+#splashScreen .logo{position:relative;width:132px;height:132px;border-radius:36px;background:radial-gradient(circle at 80% 15%,#3f9a7d66,transparent 45%),#0d1f40;box-shadow:0 0 0 2px #ffffff14,0 0 70px #4F6BFFaa;animation:spPop 1s cubic-bezier(.2,1.4,.4,1) .2s both,spGlow 2.6s ease-in-out 1.4s infinite}
 @keyframes spPop{0%{transform:scale(.3) rotate(-12deg);opacity:0}100%{transform:scale(1) rotate(0);opacity:1}}
-@keyframes spGlow{0%,100%{box-shadow:0 0 0 2px #ffffff14,0 0 50px #2878FF88}50%{box-shadow:0 0 0 2px #ffffff22,0 0 100px #00D9F5aa}}
+@keyframes spGlow{0%,100%{box-shadow:0 0 0 2px #ffffff14,0 0 50px #4F6BFF88}50%{box-shadow:0 0 0 2px #ffffff22,0 0 100px #FF7A59aa}}
 #splashScreen .vp{stroke-dasharray:100;stroke-dashoffset:100;animation:spDraw 1.1s ease-out .9s forwards}
 @keyframes spDraw{to{stroke-dashoffset:0}}
 #splashScreen .st{transform-box:fill-box;transform-origin:center;opacity:0;animation:spStar .9s cubic-bezier(.2,1.6,.4,1) 2s forwards,spTw 2s ease-in-out 3s infinite}
@@ -79,25 +79,25 @@ button:active{transform:scale(.96)}button{transition:transform .08s}
 #splashScreen .ft span{position:absolute;left:0;right:0;font-size:15px;color:#fff;opacity:0;animation:spFt 1.15s ease-in-out forwards}
 @keyframes spFt{0%{opacity:0;transform:translateY(8px)}20%,80%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-8px)}}
 #splashScreen .bar{position:absolute;left:12%;right:12%;bottom:11%;height:4px;border-radius:4px;background:#ffffff1f;overflow:hidden}
-#splashScreen .bar i{display:block;height:100%;width:0;border-radius:4px;background:#00D9F5;animation:spBar 7s linear forwards}
+#splashScreen .bar i{display:block;height:100%;width:0;border-radius:4px;background:#FF7A59;animation:spBar 7s linear forwards}
 @keyframes spBar{to{width:100%}}
 #splashScreen .ld{position:absolute;bottom:6.5%;left:0;right:0;font-size:12px;color:#a9b4cf;letter-spacing:1px}
-.hb{position:fixed;z-index:4000;pointer-events:none;font-size:72px;transform:translate(-50%,-50%);animation:hbUp .9s ease-out forwards;text-shadow:0 4px 18px #00D9F5}
+.hb{position:fixed;z-index:4000;pointer-events:none;font-size:72px;transform:translate(-50%,-50%);animation:hbUp .9s ease-out forwards;text-shadow:0 4px 18px #FF7A59}
 @keyframes hbUp{0%{opacity:0;transform:translate(-50%,-30%) scale(.3)}25%{opacity:1;transform:translate(-50%,-60%) scale(1.15)}100%{opacity:0;transform:translate(-50%,-190%) scale(1)}}
-.rlBar{position:absolute;left:0;right:0;bottom:0;height:3px;background:#ffffff2a;z-index:3}.rlBar i{display:block;height:100%;width:0;background:#00D9F5}
+.rlBar{position:absolute;left:0;right:0;bottom:0;height:3px;background:#ffffff2a;z-index:3}.rlBar i{display:block;height:100%;width:0;background:#FF7A59}
 
 nav{overflow:visible!important}
 nav button{position:relative}
 nav button.active{background:transparent!important;color:#fff!important}
-nav button.active::after{content:"";position:absolute;top:0;left:30%;right:30%;height:3px;border-radius:0 0 4px 4px;background:#00D9F5}
+nav button.active::after{content:"";position:absolute;top:0;left:30%;right:30%;height:3px;border-radius:0 0 4px 4px;background:#FF7A59}
 nav button.plus{background:transparent!important}
-nav button.plus span{display:inline-grid;place-items:center;width:50px;height:34px;border-radius:12px;background:#00D9F5;color:#fff;font-size:26px;font-weight:700;line-height:1;box-shadow:0 4px 16px #2878FF88}
+nav button.plus span{display:inline-grid;place-items:center;width:50px;height:34px;border-radius:12px;background:#FF7A59;color:#fff;font-size:26px;font-weight:700;line-height:1;box-shadow:0 4px 16px #4F6BFF88}
 nav button.plus::after{display:none}
 #cirBadge,#inBadge,#ibBadge{position:absolute;top:2px;left:55%;background:#ef4444;color:#fff;border-radius:999px;font-size:10px;min-width:16px;padding:1px 4px;font-style:normal;display:none}
 #chips{position:sticky;top:var(--hh,58px);z-index:4;display:flex;gap:8px;overflow-x:auto;padding:8px 12px;background:#0d1f40ee;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .chip{flex:none;padding:7px 15px;border-radius:999px;background:#0d1f40;color:#bbc8e8;border:0;font-size:13px;font-weight:600}
 .pill{white-space:nowrap}
-.chip.on{background:#2878FF;color:#fff}
+.chip.on{background:#4F6BFF;color:#fff}
 #rlChips{position:fixed;top:10px;left:10px;right:110px;z-index:6;display:flex;gap:6px;overflow-x:auto}
 #rlChips .chip{background:#0008;color:#fff}#rlChips .chip.on{background:#fff;color:#111}
 #csheet{position:fixed;inset:0;background:#000b;z-index:2000;align-items:flex-end}
@@ -111,36 +111,36 @@ nav button.plus::after{display:none}
 #authScreen .aurora{position:absolute;inset:0;overflow:hidden;pointer-events:none}
 #authScreen .aurora i{position:absolute;width:62vmax;height:62vmax;border-radius:50%;filter:blur(70px);opacity:.55;animation:aur 14s ease-in-out infinite alternate}
 #authScreen .aurora i:nth-child(1){background:#3a70ed;left:-25vmax;top:-20vmax}
-#authScreen .aurora i:nth-child(2){background:#2878FF;right:-30vmax;top:10vmax;animation-delay:-5s}
-#authScreen .aurora i:nth-child(3){background:#00D9F5;left:5vmax;bottom:-35vmax;animation-delay:-9s;opacity:.4}
+#authScreen .aurora i:nth-child(2){background:#4F6BFF;right:-30vmax;top:10vmax;animation-delay:-5s}
+#authScreen .aurora i:nth-child(3){background:#FF7A59;left:5vmax;bottom:-35vmax;animation-delay:-9s;opacity:.4}
 @keyframes aur{to{transform:translate(8vmax,6vmax) scale(1.15)}}
-#authScreen .gridbg{position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(#00D9F526 1px,transparent 1px),linear-gradient(90deg,#00D9F526 1px,transparent 1px);background-size:36px 36px;-webkit-mask-image:radial-gradient(circle at 50% 25%,#000,transparent 72%);mask-image:radial-gradient(circle at 50% 25%,#000,transparent 72%)}
+#authScreen .gridbg{position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(#FF7A5926 1px,transparent 1px),linear-gradient(90deg,#FF7A5926 1px,transparent 1px);background-size:36px 36px;-webkit-mask-image:radial-gradient(circle at 50% 25%,#000,transparent 72%);mask-image:radial-gradient(circle at 50% 25%,#000,transparent 72%)}
 #authScreen .auth-wrap{position:relative;z-index:1;width:100%;margin:0 auto;padding:22px 18px}
 .auth-card.glass{background:linear-gradient(160deg,#ffffff24,#ffffff0b);border:1px solid #ffffff38;border-radius:28px;padding:26px 22px 22px;-webkit-backdrop-filter:blur(22px);backdrop-filter:blur(22px);box-shadow:0 24px 70px #000b,inset 0 1px 0 #ffffff40}
-.auth-logo .lgRing{position:relative;display:inline-grid;place-items:center;width:92px;height:92px;border-radius:50%;padding:3px;background:conic-gradient(from 0deg,#00D9F5,#2878FF,#00D9F5,#00D9F5);animation:spinr 6s linear infinite;box-shadow:0 0 34px #2878FFaa}
+.auth-logo .lgRing{position:relative;display:inline-grid;place-items:center;width:92px;height:92px;border-radius:50%;padding:3px;background:conic-gradient(from 0deg,#FF7A59,#4F6BFF,#FF7A59,#FF7A59);animation:spinr 6s linear infinite;box-shadow:0 0 34px #4F6BFFaa}
 .auth-logo .lgRing>span{animation:spinr 6s linear infinite reverse;border-radius:50%!important}
 @keyframes spinr{to{transform:rotate(360deg)}}
-.auth-logo .wm{font-size:34px;letter-spacing:7px;background:#00D9F5;-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none}
+.auth-logo .wm{font-size:34px;letter-spacing:7px;background:#FF7A59;-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none}
 .seg{position:relative;display:flex;background:#0d1f40aa;border:1px solid #ffffff22;border-radius:999px;padding:4px;margin:6px 0 14px}
-.seg i{position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);border-radius:999px;background:#2878FF;box-shadow:0 4px 18px #2878FF88;transition:transform .28s cubic-bezier(.4,.9,.3,1)}
+.seg i{position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);border-radius:999px;background:#4F6BFF;box-shadow:0 4px 18px #4F6BFF88;transition:transform .28s cubic-bezier(.4,.9,.3,1)}
 .seg[data-m=reg] i{transform:translateX(100%)}
 .seg button{position:relative;flex:1;background:transparent!important;border:0;border-radius:999px;color:#ccd7f2;font-weight:800;padding:11px 0}
 .seg button:not(.ghost){color:#fff}
 .fld{display:flex;align-items:center;gap:10px;background:#0d1f40b8;border:1px solid #ffffff26;border-radius:16px;padding:0 14px;margin:10px 0;transition:border-color .2s,box-shadow .2s}
-.fld:focus-within{border-color:#00D9F5;box-shadow:0 0 0 3px #00D9F533,0 0 22px #00D9F533}
+.fld:focus-within{border-color:#FF7A59;box-shadow:0 0 0 3px #FF7A5933,0 0 22px #FF7A5933}
 .fld>span{font-size:18px;opacity:.9;flex:none;width:22px;text-align:center}
 .fld input{background:transparent!important;border:0!important;outline:0;flex:1;min-width:0;margin:0!important;padding:15px 0!important;color:#fff}
 .fld .eye{cursor:pointer;opacity:.75;font-size:17px;padding:6px 0 6px 6px}
-#aGo{position:relative;overflow:hidden;border-radius:16px!important;padding:15px!important;font-size:16px;letter-spacing:.5px;background:#14b8a6!important;box-shadow:0 10px 30px #2878FF88}
+#aGo{position:relative;overflow:hidden;border-radius:16px!important;padding:15px!important;font-size:16px;letter-spacing:.5px;background:#14b8a6!important;box-shadow:0 10px 30px #4F6BFF88}
 #aGo::after{content:"";position:absolute;top:0;bottom:0;width:60px;left:-80px;background:linear-gradient(90deg,transparent,#ffffff66,transparent);transform:skewX(-20deg);animation:shim 3.2s ease-in-out infinite}
 @keyframes shim{to{left:120%}}
 .auth-card.glass .auth-note{text-align:center;color:#bfcbe6}
 /* floating dock */
 nav{left:12px!important;right:12px!important;bottom:10px!important;border:1px solid #ffffff26!important;border-top:1px solid #ffffff26!important;border-radius:30px!important;background:#0d1f40d9!important;-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:0 12px 34px #000b,inset 0 1px 0 #ffffff22;padding:4px 6px;z-index:30!important}
 nav button{padding:8px 0 6px!important;font-size:11px!important;font-weight:700;border-radius:20px!important}
-nav button.active::after{top:auto!important;bottom:0;left:calc(50% - 3px)!important;right:auto!important;width:6px;height:6px;border-radius:50%!important;background:#00D9F5!important;box-shadow:0 0 10px #00D9F5,0 0 18px #00D9F5}
-nav button.plus span{width:56px!important;height:56px!important;border-radius:50%!important;margin-top:-26px;font-size:32px!important;border:3px solid #0d1f40;box-shadow:0 0 0 2px #ffffff33,0 8px 26px #00D9F5aa!important;animation:orb 2.6s ease-in-out infinite}
-@keyframes orb{50%{box-shadow:0 0 0 6px #00D9F522,0 8px 34px #00D9F5aa}}
+nav button.active::after{top:auto!important;bottom:0;left:calc(50% - 3px)!important;right:auto!important;width:6px;height:6px;border-radius:50%!important;background:#FF7A59!important;box-shadow:0 0 10px #FF7A59,0 0 18px #FF7A59}
+nav button.plus span{width:56px!important;height:56px!important;border-radius:50%!important;margin-top:-26px;font-size:32px!important;border:3px solid #0d1f40;box-shadow:0 0 0 2px #ffffff33,0 8px 26px #FF7A59aa!important;animation:orb 2.6s ease-in-out infinite}
+@keyframes orb{50%{box-shadow:0 0 0 6px #FF7A5922,0 8px 34px #FF7A59aa}}
 .wrap{padding-bottom:120px!important}
 #rcm{bottom:0!important;padding-bottom:18px!important;z-index:40!important}
 /* Vybes */
@@ -149,14 +149,14 @@ nav button.plus span{width:56px!important;height:56px!important;border-radius:50
 #rlTabs{position:fixed;top:12px;left:0;right:0;display:flex;justify-content:center;gap:26px;z-index:6;pointer-events:none}
 #rlTabs button{pointer-events:auto;background:transparent;color:#ffffffb0;border:0;border-radius:0;padding:6px 2px;font-size:17px;font-weight:800;text-shadow:0 1px 8px #000;position:relative}
 #rlTabs button.on{color:#fff}
-#rlTabs button.on::after{content:"";position:absolute;left:15%;right:15%;bottom:0;height:3px;border-radius:3px;background:#00D9F5}
+#rlTabs button.on::after{content:"";position:absolute;left:15%;right:15%;bottom:0;height:3px;border-radius:3px;background:#FF7A59}
 #rlL{position:fixed;top:12px;left:12px;z-index:6}
 #rlL .pill{background:#0009;color:#ffd7a8;border:1px solid #ffffff30}
 #rlTop{top:10px!important;right:10px!important}
 #rlStories{position:fixed;top:58px;left:0;right:0;z-index:6}
 #rlStories #storyBar{display:flex;gap:12px;overflow-x:auto;padding:4px 12px}
 #rlStories .storyc{flex:none;text-align:center;width:54px}
-#rlStories .av{width:46px;height:46px;border:2px solid #00D9F5;box-shadow:0 0 12px #00D9F5aa}
+#rlStories .av{width:46px;height:46px;border:2px solid #FF7A59;box-shadow:0 0 12px #FF7A59aa}
 #rlStories .small{color:#fff;font-size:10px;text-shadow:0 1px 4px #000;white-space:nowrap;overflow:hidden}
 .reel .rlSide{bottom:128px!important;right:10px!important}
 .reel .rlSide button{background:#ffffff1c!important;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid #ffffff30!important}
@@ -199,19 +199,19 @@ nav button.plus span{width:56px!important;height:56px!important;border-radius:50
 #rlTabs{top:10px!important;left:70px!important;right:62px!important;justify-content:flex-start!important;gap:6px!important;overflow-x:auto;pointer-events:auto!important;scrollbar-width:none}
 #rlTabs::-webkit-scrollbar{display:none}
 #rlTabs button{flex:none;display:flex;align-items:center;gap:4px;background:#ffffff18!important;border:1px solid #ffffff28!important;border-radius:999px!important;padding:8px 12px!important;font-size:13px!important;color:#fff!important;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
-#rlTabs button.on{background:#2878FF!important;border-color:#fff8!important;box-shadow:0 0 16px #00D9F5aa}
+#rlTabs button.on{background:#4F6BFF!important;border-color:#fff8!important;box-shadow:0 0 16px #FF7A59aa}
 #rlTabs button.on::after{display:none!important}
 #rlTop{top:10px!important;right:8px!important}
 #rlTop button:first-child{display:none}
 #rlTop button{width:42px;height:42px}
 #rlL{top:8px!important;left:10px!important}
-#aura{width:48px;height:48px;border-radius:50%;padding:0;border:2px solid #fff9;background:conic-gradient(from 0deg,#00D9F5,#2878FF,#00D9F5,#fbbf24,#00D9F5);animation:spin 6s linear infinite;box-shadow:0 0 18px #00D9F5aa;position:relative}
+#aura{width:48px;height:48px;border-radius:50%;padding:0;border:2px solid #fff9;background:conic-gradient(from 0deg,#FF7A59,#4F6BFF,#FF7A59,#fbbf24,#FF7A59);animation:spin 6s linear infinite;box-shadow:0 0 18px #FF7A59aa;position:relative}
 #aura i{position:absolute;inset:4px;border-radius:50%;background:#0d1f40;color:#fff;font-style:normal;font-weight:900;font-size:17px;display:grid;place-items:center;animation:spin 6s linear infinite reverse}
 @keyframes spin{to{transform:rotate(360deg)}}
 #rlL .pill{position:absolute;left:0;top:40px;font-size:11px;padding:2px 7px;background:#000b}
 #rlStories{top:62px!important}
 #vpop{position:fixed;inset:0;z-index:3000}
-#vpop button{position:fixed;width:48px;height:48px;border-radius:50%;padding:0;font-size:26px;background:#0d1f40;border:2px solid #ffffff55;box-shadow:0 6px 20px #000a,0 0 14px #00D9F588;transform:translate(-50%,-50%) scale(0);animation:vpIn .28s cubic-bezier(.3,1.6,.5,1) forwards}
+#vpop button{position:fixed;width:48px;height:48px;border-radius:50%;padding:0;font-size:26px;background:#0d1f40;border:2px solid #ffffff55;box-shadow:0 6px 20px #000a,0 0 14px #FF7A5988;transform:translate(-50%,-50%) scale(0);animation:vpIn .28s cubic-bezier(.3,1.6,.5,1) forwards}
 @keyframes vpIn{to{transform:translate(-50%,-50%) scale(1)}}
 .hp{position:fixed;z-index:4000;pointer-events:none;font-size:26px;animation:hpUp .9s ease-out forwards}
 @keyframes hpUp{from{opacity:1;transform:translate(0,0) scale(.6)}to{opacity:0;transform:translate(var(--dx),var(--dy)) scale(1.3)}}
@@ -220,10 +220,10 @@ nav button.plus span{width:56px!important;height:56px!important;border-radius:50
 .vcRow{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:12px}
 .vcRow button{flex:1 1 28%;min-width:92px;padding:14px 6px;font-size:15px;border-radius:18px;background:#ffffff14;border:1px solid #ffffff30;color:#fff}
 .vcRow button span{display:block;font-size:30px}
-.aBig{width:120px;height:120px;margin:4px auto 10px;border-radius:50%;background:conic-gradient(from 0deg,#00D9F5,#2878FF,#00D9F5,#fbbf24,#00D9F5);animation:spin 6s linear infinite;position:relative;box-shadow:0 0 40px #00D9F5aa}
+.aBig{width:120px;height:120px;margin:4px auto 10px;border-radius:50%;background:conic-gradient(from 0deg,#FF7A59,#4F6BFF,#FF7A59,#fbbf24,#FF7A59);animation:spin 6s linear infinite;position:relative;box-shadow:0 0 40px #FF7A59aa}
 .aBig b{position:absolute;inset:8px;border-radius:50%;background:#0d1f40;display:grid;place-items:center;font-size:40px;animation:spin 6s linear infinite reverse}
 .aBar{height:10px;border-radius:6px;background:#ffffff1c;overflow:hidden;margin:6px 0 12px}
-.aBar i{display:block;height:100%;background:#00D9F5}
+.aBar i{display:block;height:100%;background:#FF7A59}
 .aGrid{display:flex;gap:8px}.aGrid>div{flex:1;background:#ffffff12;border-radius:14px;padding:10px;text-align:center}.aGrid b{display:block;font-size:20px}
 
 /* ===== v10 WORLD: simple vertical vibe feed ===== */
@@ -248,13 +248,13 @@ nav button.plus span{width:56px!important;height:56px!important;border-radius:50
 #toast{pointer-events:none!important}
 nav button{font-size:28px!important;line-height:1;padding:10px 0 8px!important}
 nav button.plus span{font-size:34px!important}
-#sndHint{position:fixed;top:118px;left:50%;transform:translateX(-50%);z-index:9;background:#000c;color:#fff;border:1px solid #ffffff55;border-radius:999px;padding:9px 16px;font-weight:800;font-size:14px;box-shadow:0 0 18px #00D9F5aa;animation:pulse 1.4s ease-in-out infinite}
+#sndHint{position:fixed;top:118px;left:50%;transform:translateX(-50%);z-index:9;background:#000c;color:#fff;border:1px solid #ffffff55;border-radius:999px;padding:9px 16px;font-weight:800;font-size:14px;box-shadow:0 0 18px #FF7A59aa;animation:pulse 1.4s ease-in-out infinite}
 @keyframes pulse{50%{transform:translateX(-50%) scale(1.07)}}
 #sndHint.hidden{display:none}
 .reel .rlBar{height:6px!important;border-radius:4px!important;touch-action:none;cursor:pointer;background:#ffffff40!important}
 .reel .rlBar::before{content:"";position:absolute;left:-8px;right:-8px;top:-18px;bottom:-18px}
 .reel .rlBar i{position:relative;border-radius:4px}
-.reel .rlBar i::after{content:"";position:absolute;right:-7px;top:-4px;width:14px;height:14px;border-radius:50%;background:#fff;box-shadow:0 0 10px #00D9F5,0 0 3px #000}
+.reel .rlBar i::after{content:"";position:absolute;right:-7px;top:-4px;width:14px;height:14px;border-radius:50%;background:#fff;box-shadow:0 0 10px #FF7A59,0 0 3px #000}
 .reel .rlBar.drag{height:10px!important}
 .reel .rlBar.drag i::after{transform:scale(1.5)}
 .rlBar b{display:none;position:absolute;bottom:22px;transform:translateX(-50%);background:#000c;color:#fff;font:800 13px system-ui;padding:3px 9px;border-radius:10px;white-space:nowrap}
@@ -262,22 +262,22 @@ nav button.plus span{font-size:34px!important}
 #paysheet{position:fixed;inset:0;background:#000c;z-index:2000;align-items:flex-end}
 #paysheet .card{width:100%;margin:0;border-radius:26px 26px 0 0;background:#0d1f40;border:1px solid #ffffff22;padding-bottom:26px;max-height:92vh;overflow:auto}
 .payStep{background:#ffffff12;border-radius:14px;padding:12px;margin:8px 0}
-.payNum{font-size:26px;font-weight:900;letter-spacing:1px;color:#00D9F5;margin:4px 0}
+.payNum{font-size:26px;font-weight:900;letter-spacing:1px;color:#FF7A59;margin:4px 0}
 
 /* ===== v12 chains ===== */
-#chInfo{display:flex;gap:10px;align-items:center;background:linear-gradient(135deg,#2878FF33,#00D9F533);border:1px solid #00D9F566;border-radius:14px;padding:10px 12px;margin-bottom:8px}
+#chInfo{display:flex;gap:10px;align-items:center;background:linear-gradient(135deg,#4F6BFF33,#FF7A5933);border:1px solid #FF7A5966;border-radius:14px;padding:10px 12px;margin-bottom:8px}
 #chInfo>span{font-size:26px}#chInfo>div{flex:1}
-#dropBar{position:fixed;z-index:8;top:132px;left:12px;right:70px;display:flex;align-items:center;gap:8px;background:linear-gradient(135deg,#2878FFdd,#00D9F5dd);border:1px solid #fff7;border-radius:999px;padding:8px 14px;color:#fff;box-shadow:0 0 18px #00D9F588;font-size:13px;text-align:left}
+#dropBar{position:fixed;z-index:8;top:132px;left:12px;right:70px;display:flex;align-items:center;gap:8px;background:linear-gradient(135deg,#4F6BFFdd,#FF7A59dd);border:1px solid #fff7;border-radius:999px;padding:8px 14px;color:#fff;box-shadow:0 0 18px #FF7A5988;font-size:13px;text-align:left}
 #dropBar i{font-style:normal;font-weight:800;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #dropBar b{background:#0008;border-radius:999px;padding:2px 8px;font-size:12px}
-#dropBar.done{background:linear-gradient(135deg,#0f766ecc,#00D9F5cc)}
-.chPill{position:absolute;top:178px;left:12px;z-index:4;background:#000b;color:#fff;border:1px solid #00D9F5;border-radius:999px;padding:7px 13px;font-size:13px;font-weight:800;box-shadow:0 0 14px #00D9F5aa}
-.reel .rlSide .rlChain{background:linear-gradient(135deg,#00D9F5aa,#2878FFaa)!important}
+#dropBar.done{background:linear-gradient(135deg,#0f766ecc,#FF7A59cc)}
+.chPill{position:absolute;top:178px;left:12px;z-index:4;background:#000b;color:#fff;border:1px solid #FF7A59;border-radius:999px;padding:7px 13px;font-size:13px;font-weight:800;box-shadow:0 0 14px #FF7A59aa}
+.reel .rlSide .rlChain{background:linear-gradient(135deg,#FF7A59aa,#4F6BFFaa)!important}
 #chv{position:fixed;inset:0;z-index:1500;background:radial-gradient(120% 80% at 50% 0%,#1d356e,#0d1f40);display:flex;flex-direction:column}
 #chv.hidden{display:none}
 #chBars{display:flex;gap:4px;padding:12px 12px 0}
 #chBars i{flex:1;height:4px;border-radius:3px;background:#ffffff33}
-#chBars i.d{background:#fff}#chBars i.c{background:#00D9F5}
+#chBars i.d{background:#fff}#chBars i.c{background:#FF7A59}
 #chTop{display:flex;align-items:center;justify-content:space-between;padding:10px 14px;color:#fff;font-size:15px;position:relative;z-index:3}
 #chTop button{width:40px;height:40px;border-radius:50%;padding:0;background:#ffffff22;color:#fff}
 #chStage{flex:1;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;margin:0 10px;border-radius:26px;background:#0d1f40;border:1.5px solid hsla(var(--vh,222),95%,68%,.6);box-shadow:0 0 28px hsla(var(--vh,222),95%,60%,.5)}
@@ -285,18 +285,18 @@ nav button.plus span{font-size:34px!important}
 #chStage.lock img,#chStage.lock video,#chStage.lock .chTxt{filter:blur(26px)}
 .chTxt{color:#fff;font-size:24px;font-weight:800;text-align:center;padding:24px}
 .chTxt.ov{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,#000b);font-size:18px}
-.chBig{color:#fff;text-align:center;padding:24px}.chBig h2{font-size:28px;margin:8px 0}.chBig small{letter-spacing:3px;color:#00D9F5;font-weight:900}
+.chBig{color:#fff;text-align:center;padding:24px}.chBig h2{font-size:28px;margin:8px 0}.chBig small{letter-spacing:3px;color:#FF7A59;font-weight:900}
 .chHint{margin-top:14px;background:#ffffff1c;border-radius:12px;padding:10px;font-weight:700}
 #chTapL,#chTapR{position:absolute;top:96px;bottom:150px;width:34%;z-index:2}
 #chTapL{left:0}#chTapR{right:0}
 #chBot{padding:10px 14px calc(14px + env(safe-area-inset-bottom));color:#fff;position:relative;z-index:3}
 .chBy{display:flex;align-items:center;gap:10px;margin-bottom:10px}.chBy>div{flex:1}
 .chIc{width:44px;height:44px;border-radius:50%;padding:0;background:#ffffff22;color:#fff;font-size:20px}
-.chAdd{width:100%;padding:15px;font-size:17px;font-weight:900;border-radius:16px;background:#2878FF;box-shadow:0 0 22px #00D9F5aa}
+.chAdd{width:100%;padding:15px;font-size:17px;font-weight:900;border-radius:16px;background:#4F6BFF;box-shadow:0 0 22px #FF7A59aa}
 .chLockMsg{position:absolute;inset:0;display:grid;place-items:center;text-align:center;font-weight:900;font-size:20px;color:#fff;pointer-events:none;padding:20px;filter:none!important}
 
 /* ===== v13 Moments ===== */
-.moHero{display:flex;gap:12px;align-items:center;background:linear-gradient(135deg,#2878FF33,#00D9F533);border:1px solid #00D9F566;border-radius:18px;padding:14px;margin-bottom:10px}
+.moHero{display:flex;gap:12px;align-items:center;background:linear-gradient(135deg,#4F6BFF33,#FF7A5933);border:1px solid #FF7A5966;border-radius:18px;padding:14px;margin-bottom:10px}
 .moCard{display:flex;gap:12px;align-items:center;cursor:pointer}
 .moK{font-size:30px;width:48px;height:48px;border-radius:14px;background:#ffffff14;display:grid;place-items:center;flex:none}
 .moPh{flex:none;font-size:12px;font-weight:800;border-radius:999px;padding:5px 10px;background:#ffffff18}
@@ -304,9 +304,9 @@ nav button.plus span{font-size:34px!important}
 .moH{margin:14px 4px 6px;opacity:.85}
 .moKinds{display:flex;gap:6px;overflow-x:auto;margin:6px 0}
 .moKinds button{flex:none;display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 10px;border-radius:14px;background:#ffffff14;border:1px solid #ffffff22;color:inherit;font-size:20px}
-.moKinds button span{font-size:11px}.moKinds button.on{background:#2878FF;border-color:#fff8}
+.moKinds button span{font-size:11px}.moKinds button.on{background:#4F6BFF;border-color:#fff8}
 .moTop{text-align:center;background:#1d356e;border:1px solid #ffffff22;border-radius:22px;padding:18px;margin-bottom:10px}
-.moBig{font-size:30px;font-weight:900;margin:8px 0 2px;background:#00D9F5;-webkit-background-clip:text;background-clip:text;color:transparent}
+.moBig{font-size:30px;font-weight:900;margin:8px 0 2px;background:#FF7A59;-webkit-background-clip:text;background-clip:text;color:transparent}
 .moMems{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}.moMem{position:relative;display:inline-block}.moMem i{position:absolute;right:-4px;bottom:-4px;font-size:13px;font-style:normal}
 .moRow{display:flex;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid #ffffff14}
 .moTh{width:46px;height:46px;border-radius:10px;object-fit:cover;flex:none}
@@ -320,12 +320,12 @@ nav button.plus span{font-size:34px!important}
 #cirBadge{display:none}
 
 /* v14 feel polish */
-nav button.active{filter:drop-shadow(0 0 8px #00D9F5aa)}
+nav button.active{filter:drop-shadow(0 0 8px #FF7A59aa)}
 nav button{transition:transform .18s cubic-bezier(.3,1.6,.5,1),filter .3s}
 nav button:active{transform:scale(.86)}
 @keyframes pgIn{from{opacity:0;transform:scale(.97);filter:blur(7px)}to{opacity:1;transform:none;filter:none}}
 .page.active:not(#reels){animation:pgIn .32s ease-out}
-#bglow{position:fixed;inset:0;pointer-events:none;z-index:1400;opacity:0;transition:opacity .6s;box-shadow:inset 0 0 38px 6px #2878FFcc,inset 0 0 90px 10px #00D9F555;border-radius:0}
+#bglow{position:fixed;inset:0;pointer-events:none;z-index:1400;opacity:0;transition:opacity .6s;box-shadow:inset 0 0 38px 6px #4F6BFFcc,inset 0 0 90px 10px #FF7A5955;border-radius:0}
 body.alert #bglow{opacity:1;animation:breathe 3.6s ease-in-out infinite}
 @keyframes breathe{0%,100%{opacity:.18}50%{opacity:.85}}
 #bloom{position:fixed;inset:0;z-index:1450;pointer-events:none;background:#0d1f40;-webkit-mask-image:radial-gradient(circle at 50% 55%,transparent 0,transparent var(--r,0%),#000 calc(var(--r,0%) + 25%));mask-image:radial-gradient(circle at 50% 55%,transparent 0,transparent var(--r,0%),#000 calc(var(--r,0%) + 25%));opacity:.92}
@@ -333,23 +333,23 @@ body.alert #bglow{opacity:1;animation:breathe 3.6s ease-in-out infinite}
 #bloom.go{animation:bl 1.1s ease-out forwards}
 @keyframes bl{from{--r:0%}to{--r:110%;opacity:0}}
 #aura{animation:spin 6s linear infinite,apulse 2.8s ease-in-out infinite}
-@keyframes apulse{0%,100%{box-shadow:0 0 14px #00D9F588}50%{box-shadow:0 0 30px #00D9F5,0 0 16px #2878FF}}
+@keyframes apulse{0%,100%{box-shadow:0 0 14px #FF7A5988}50%{box-shadow:0 0 30px #FF7A59,0 0 16px #4F6BFF}}
 @media(prefers-reduced-motion:reduce){.page.active:not(#reels){animation:none}body.alert #bglow{animation:none;opacity:.5}#bloom{display:none}}
 
 /* v15 glass + spring rail */
 .reel .rlSide{gap:20px!important}
 .reel .rlSide button{background:#ffffff1f!important;-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);border:1px solid #ffffff44!important;box-shadow:0 4px 16px #0006,0 0 14px hsla(var(--vh,222),95%,65%,.35);transition:transform .18s cubic-bezier(.3,1.6,.5,1),background .2s,box-shadow .2s}
-.reel .rlSide button:active{transform:scale(1.12);background:#2878FF66!important;box-shadow:0 0 22px #2878FF99}
+.reel .rlSide button:active{transform:scale(1.12);background:#4F6BFF66!important;box-shadow:0 0 22px #4F6BFF99}
 @keyframes railIn{from{opacity:0;transform:translateX(46px) scale(.8)}to{opacity:1;transform:none}}
 .reel.live .rlSide button{animation:railIn .38s cubic-bezier(.2,1.5,.4,1) both}
 .reel.live .rlSide button:nth-child(2){animation-delay:.05s}.reel.live .rlSide button:nth-child(3){animation-delay:.1s}.reel.live .rlSide button:nth-child(4){animation-delay:.15s}.reel.live .rlSide button:nth-child(5){animation-delay:.2s}.reel.live .rlSide button:nth-child(6){animation-delay:.25s}
 .reel video{transition:filter .5s}.reel video.ld{filter:blur(10px) brightness(.7)}
 @media(prefers-reduced-motion:reduce){.reel.live .rlSide button{animation:none}}
-#vstamp{position:fixed;top:60px;left:50%;transform:translateX(-50%);z-index:99999;pointer-events:none;background:#000c;color:#00D9F5;font:700 12px sans-serif;padding:5px 12px;border-radius:99px;border:1px solid #00D9F5;animation:vst 9s forwards}@keyframes vst{0%,80%{opacity:1}100%{opacity:0;visibility:hidden}}.reel{isolation:isolate}
+#vstamp{position:fixed;top:60px;left:50%;transform:translateX(-50%);z-index:99999;pointer-events:none;background:#000c;color:#FF7A59;font:700 12px sans-serif;padding:5px 12px;border-radius:99px;border:1px solid #FF7A59;animation:vst 9s forwards}@keyframes vst{0%,80%{opacity:1}100%{opacity:0;visibility:hidden}}.reel{isolation:isolate}
 .reel .rlBg{position:absolute;inset:-12%;width:124%;height:124%;object-fit:cover;z-index:-1;filter:blur(34px) saturate(1.6) brightness(.62);pointer-events:none}
 .reel video{background:transparent!important}
 .av.on{outline:2px solid #34d399;outline-offset:2px;animation:onl 2.2s ease-in-out infinite}
-@keyframes onl{0%,100%{filter:drop-shadow(0 0 2px #34d399)}50%{filter:drop-shadow(0 0 10px #34d399) drop-shadow(0 0 4px #00D9F5)}}
+@keyframes onl{0%,100%{filter:drop-shadow(0 0 2px #34d399)}50%{filter:drop-shadow(0 0 10px #34d399) drop-shadow(0 0 4px #FF7A59)}}
 @media(prefers-reduced-motion:reduce){.av.on{animation:none}}
 /* v18 pulse */
 #atm{position:fixed;top:0;left:0;right:0;height:300px;z-index:5;pointer-events:none;background:linear-gradient(180deg,hsla(var(--atm,222),90%,55%,.5),transparent);transition:background 2s}
@@ -372,7 +372,7 @@ body.alert #bglow{opacity:1;animation:breathe 3.6s ease-in-out infinite}
 #pulseRow{display:none!important}
 #pulse{min-height:100vh;margin:-14px -14px 0;padding:14px 14px 130px;background:radial-gradient(130% 55% at 50% 0%,hsla(var(--atm,222),90%,45%,.5),transparent 72%)}
 .phTop{display:flex;align-items:center;gap:10px;margin-bottom:12px}
-.phTop button.go{flex:1;font-size:17px;padding:14px;border-radius:999px;background:#2878FF;border:1px solid #fff6;box-shadow:0 0 22px #2878FF88;color:#fff;font-weight:800}
+.phTop button.go{flex:1;font-size:17px;padding:14px;border-radius:999px;background:#4F6BFF;border:1px solid #fff6;box-shadow:0 0 22px #4F6BFF88;color:#fff;font-weight:800}
 .phTop button.sr{flex:none;width:50px;height:50px;border-radius:50%;padding:0;font-size:22px;background:#ffffff1f;border:1px solid #ffffff40;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
 .phFaces{display:flex;gap:8px;justify-content:space-between;margin-bottom:14px}
 .phFaces button{flex:1;height:58px;border-radius:20px;font-size:28px;padding:0;background:#ffffff14;border:2px solid transparent;transition:transform .18s cubic-bezier(.3,1.6,.5,1)}
@@ -385,7 +385,7 @@ body.alert #bglow{opacity:1;animation:breathe 3.6s ease-in-out infinite}
 .phH{margin:16px 2px 8px;font-size:15px;color:#fff;opacity:.9}
 .phOn{display:flex;gap:12px;overflow-x:auto;padding:4px 2px 8px}.phOn button{flex:none;background:transparent;padding:0;border:0}
 .phRt{display:flex;gap:10px;overflow-x:auto;padding:2px 2px 10px}
-.phRt .rth{flex:none;width:104px;height:150px;border-radius:18px;overflow:hidden;position:relative;background:#0d1f40;border:1px solid #ffffff30;box-shadow:0 0 14px #2878FF55}
+.phRt .rth{flex:none;width:104px;height:150px;border-radius:18px;overflow:hidden;position:relative;background:#0d1f40;border:1px solid #ffffff30;box-shadow:0 0 14px #4F6BFF55}
 .phRt .rth img{width:100%;height:100%;object-fit:cover}.phRt .rth span{position:absolute;inset:0;display:grid;place-items:center;font-size:30px;color:#fff;text-shadow:0 2px 8px #000}
 .phRt .all{flex:none;width:104px;height:150px;border-radius:18px;font-size:34px;background:#ffffff1a;border:1px dashed #ffffff55}
 @media(prefers-reduced-motion:reduce){.phb{animation:none}}
@@ -398,7 +398,7 @@ body.alert #bglow{opacity:1;animation:breathe 3.6s ease-in-out infinite}
 .lvBtns .vid{background:#ff2d55;color:#fff;box-shadow:0 0 18px #ff2d5588}
 #lvMsgs{max-height:42vh;overflow-y:auto;display:flex;flex-direction:column;gap:6px;padding:8px 2px}
 .lvM{max-width:82%;padding:8px 12px;border-radius:16px;background:#ffffff1a;color:#fff;align-self:flex-start;word-break:break-word}
-.lvM.me{align-self:flex-end;background:linear-gradient(135deg,#2878FFcc,#1d4ed8cc)}
+.lvM.me{align-self:flex-end;background:linear-gradient(135deg,#4F6BFFcc,#37be9fcc)}
 .lvM b{display:block;font-size:11px;opacity:.8}
 .lvSend{display:flex;gap:8px;margin-top:8px}.lvSend input{flex:1}.lvSend button{flex:none;width:56px}
 .lvMem{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.lvMem span{background:#ffffff18;border-radius:999px;padding:4px 10px;font-size:12px;color:#fff}
@@ -420,11 +420,11 @@ body.alert #bglow{opacity:1;animation:breathe 3.6s ease-in-out infinite}
 #pulse{padding-top:10px}
 .psWrap{margin:0 0 8px}.psQ{padding:10px 16px;font-size:15px;background:#ffffff14}
 .phTop{margin-bottom:10px}
-.phTop button.go{display:flex;align-items:center;gap:10px;text-align:left;font-size:15px;font-weight:700;padding:12px 18px;background:linear-gradient(135deg,#2878FFcc,#1d4ed8cc);border:1px solid #ffffff55;box-shadow:0 0 18px #2878FF66}
+.phTop button.go{display:flex;align-items:center;gap:10px;text-align:left;font-size:15px;font-weight:700;padding:12px 18px;background:linear-gradient(135deg,#4F6BFFcc,#37be9fcc);border:1px solid #ffffff55;box-shadow:0 0 18px #4F6BFF66}
 .phGi{font-size:20px}
 .phQ{display:flex;gap:8px;margin:0 0 12px}.phQ button{flex:1;height:50px;border-radius:16px;font-size:26px;padding:0;background:#ffffff14;border:1px solid #ffffff22;transition:transform .18s cubic-bezier(.3,1.6,.5,1)}.phQ button:active{transform:scale(.88)}
 .phOn{display:flex;gap:14px;overflow-x:auto;padding:2px 2px 10px;margin-bottom:4px}.phOn button{flex:none;background:transparent;padding:0;border:0;display:flex;flex-direction:column;align-items:center;gap:4px}.phOn span{font-size:11px;max-width:54px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#fff;opacity:.85}
-.phDrop{background:#3a70ed!important;border:1px solid #ffffff55!important;box-shadow:0 0 22px #2878FF66;margin:6px 0 10px;padding:14px 16px}
+.phDrop{background:#3a70ed!important;border:1px solid #ffffff55!important;box-shadow:0 0 22px #4F6BFF66;margin:6px 0 10px;padding:14px 16px}
 .phDn{background:#0005;border-radius:999px;padding:4px 12px;font-weight:800}
 .phH2{margin:16px 2px 8px;font-size:18px;font-weight:800;color:#fff}
 .phFaces{margin-bottom:10px;gap:6px}.phFaces button{height:40px;border-radius:14px;font-size:20px}
@@ -441,10 +441,10 @@ body.alert #bglow{opacity:1;animation:breathe 3.6s ease-in-out infinite}
 .phTop button.sr,.phTop button.sr2,.phTop button.sr3{width:44px;height:44px;font-size:20px}
 .phTop button.sr3{flex:none;border-radius:50%;padding:0;background:#ffffff1f;border:1px solid #ffffff40}
 .phOn{gap:12px;padding:4px 2px 12px}
-.phC .phR{position:relative;width:66px;height:66px;border-radius:50%;padding:3px;background:linear-gradient(135deg,var(--a,#2878FF),var(--b,#00D9F5));box-shadow:0 0 14px var(--a,#2878FF)}
+.phC .phR{position:relative;width:66px;height:66px;border-radius:50%;padding:3px;background:linear-gradient(135deg,var(--a,#4F6BFF),var(--b,#FF7A59));box-shadow:0 0 14px var(--a,#4F6BFF)}
 .phC .phR .av{width:60px;height:60px;border:2px solid #0d1f40;outline:none;animation:none;filter:none;box-shadow:none;font-size:22px}
 .phC .phR em{position:absolute;right:-4px;bottom:-4px;font-style:normal;font-size:17px;background:#0d1f40;border-radius:50%;width:26px;height:26px;display:grid;place-items:center;border:1px solid #ffffff44}
-.phC.mine .phR em{background:#2878FF;color:#fff;font-weight:800}
+.phC.mine .phR em{background:#4F6BFF;color:#fff;font-weight:800}
 .phFeed .card{border-radius:22px;border:1px solid #ffffff22;box-shadow:0 6px 22px #0006;margin:0 0 12px}
 .phFeed .card.top{margin:0 0 12px}
 .phFeed .pimg{width:100%;max-height:68vh;object-fit:cover;border-radius:16px}
@@ -465,9 +465,9 @@ body.alert #bglow{opacity:1;animation:breathe 3.6s ease-in-out infinite}
 .ibRow .ibMid{flex:1;min-width:0}.ibRow .ibMid b{display:block;font-size:16px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .ibLast{font-size:14px;opacity:.7;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin-top:2px}.ibLast.un{opacity:1;font-weight:800;color:#fff}
 .ibEnd{display:flex;flex-direction:column;align-items:flex-end;gap:6px;flex:none;font-size:12px;opacity:.9}
-.ibEnd em{font-style:normal;background:#2878FF;color:#fff;border-radius:999px;min-width:22px;height:22px;padding:0 6px;display:grid;place-items:center;font-weight:800;box-shadow:0 0 10px #2878FF88}
+.ibEnd em{font-style:normal;background:#4F6BFF;color:#fff;border-radius:999px;min-width:22px;height:22px;padding:0 6px;display:grid;place-items:center;font-weight:800;box-shadow:0 0 10px #4F6BFF88}
 .ibRow .av{width:54px;height:54px}
-.ibIc{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;font-size:26px;background:linear-gradient(135deg,#ff2d5566,#2878FF88);border:1px solid #ffffff44;flex:none}
+.ibIc{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;font-size:26px;background:linear-gradient(135deg,#ff2d5566,#4F6BFF88);border:1px solid #ffffff44;flex:none}
 .ibSep{margin:10px 4px 4px;font-size:12px;opacity:.7;letter-spacing:.08em}
 .ibEmpty{text-align:center;padding:34px 16px;border-radius:22px;background:#ffffff0d;border:1px dashed #ffffff33;margin-top:8px}
 .ibEmpty .row{justify-content:center;margin-top:12px}
@@ -515,10 +515,10 @@ input::placeholder,textarea::placeholder{color:#a9c6ff!important}
 .reel .rlCap .hsh{color:#9cc2ff;font-weight:700}
 .reel .rlSide{gap:13px!important}
 .rlEnd{flex:none;width:100%;height:100%;scroll-snap-align:start;display:grid!important;place-items:center;text-align:center;color:#fff;background:linear-gradient(160deg,#0d1f40,#06143a)}
-.rlEnd button{background:#2878FF;color:#fff;border:0;border-radius:24px;padding:12px 22px;font-weight:800}
+.rlEnd button{background:#4F6BFF;color:#fff;border:0;border-radius:24px;padding:12px 22px;font-weight:800}
 #rl2x{position:fixed;top:92px;left:50%;transform:translateX(-50%);z-index:99998;background:#000a;color:#fff;font-weight:800;padding:6px 14px;border-radius:16px;display:none}
 #rlCoach{position:fixed;inset:0;z-index:99997;background:#000c;color:#fff;display:none;place-items:center;text-align:center;padding:30px}
-#rlCoach div{max-width:300px;line-height:2;font-size:16px}#rlCoach button{margin-top:14px;background:#2878FF;color:#fff;border:0;border-radius:22px;padding:11px 26px;font-weight:800}
+#rlCoach div{max-width:300px;line-height:2;font-size:16px}#rlCoach button{margin-top:14px;background:#4F6BFF;color:#fff;border:0;border-radius:22px;padding:11px 26px;font-weight:800}
 
 body.inThread nav,body.inThread header{display:none!important}
 #thread{position:fixed;inset:0;z-index:60;display:flex;flex-direction:column;background:linear-gradient(180deg,#071a4d,#04112f);padding-top:env(safe-area-inset-top)}
@@ -531,7 +531,7 @@ body.inThread nav,body.inThread header{display:none!important}
 #thMsgs{flex:1;overflow-y:auto;padding:10px 10px 6px;display:flex;flex-direction:column;gap:3px;overscroll-behavior:contain}
 .thDay{align-self:center;background:#ffffff1f;color:#dbe7ff;font-size:11px;font-weight:700;padding:3px 12px;border-radius:12px;margin:10px 0 6px}
 .thMsgs .bub,#thMsgs .bub{max-width:80%;width:fit-content;padding:7px 11px 5px;border-radius:18px 18px 18px 5px;background:#12348f;color:#fff;align-self:flex-start;word-break:break-word;line-height:1.35;position:relative}
-#thMsgs .bub.me{align-self:flex-end;background:#2878FF;border-radius:18px 18px 5px 18px}
+#thMsgs .bub.me{align-self:flex-end;background:#4F6BFF;border-radius:18px 18px 5px 18px}
 #thMsgs .bub.gp{margin-top:0}#thMsgs .bub.nw{margin-top:8px}
 #thMsgs .bub .tm{display:block;text-align:right;font-size:10px;opacity:.7;margin-top:2px}
 #thMsgs .bub a{color:#bcd6ff;text-decoration:underline}
@@ -539,7 +539,7 @@ body.inThread nav,body.inThread header{display:none!important}
 .thQ{border-left:3px solid #9cc2ff;background:#00000033;border-radius:8px;padding:4px 8px;margin-bottom:5px;font-size:12px;opacity:.95;cursor:pointer}
 .thQ b{display:block;color:#9cc2ff}
 .thHi{text-align:center;color:#dbe7ff;margin:auto;padding:20px}.thHi button{margin:4px;background:#ffffff1f;color:#fff;border:1px solid #ffffff30;border-radius:18px;padding:8px 14px}
-#thDown{position:absolute;right:14px;bottom:78px;width:42px;height:42px;border-radius:50%;background:#2878FF;color:#fff;border:0;font-size:18px;z-index:2;padding:0}
+#thDown{position:absolute;right:14px;bottom:78px;width:42px;height:42px;border-radius:50%;background:#4F6BFF;color:#fff;border:0;font-size:18px;z-index:2;padding:0}
 #thDown i{position:absolute;top:-6px;right:-4px;background:#ff4d6d;color:#fff;font-style:normal;font-size:11px;border-radius:9px;padding:1px 6px}
 #thReply{display:flex;align-items:center;gap:8px;padding:6px 12px;background:#0d1f40;border-top:1px solid #ffffff22;font-size:13px}
 #thReply.hidden{display:none!important}#thReply div{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -558,11 +558,11 @@ body.inThread nav,body.inThread header{display:none!important}
 #csheet .cgrid.c2{grid-template-columns:1fr 1fr}
 #csheet .cgrid button{padding:12px 4px;border-radius:16px;font-weight:700;font-size:13px;text-align:center;line-height:1.15;border:1px solid #ffffff1c}
 #csheet .cgrid button small{font-size:10.5px;font-weight:500;color:#aac4ff;margin-top:1px}
-#csheet .cgrid button.sug{background:#2878FF;border-color:#9cc2ff}#csheet .cgrid button.sug small{color:#e4eeff}
+#csheet .cgrid button.sug{background:#4F6BFF;border-color:#9cc2ff}#csheet .cgrid button.sug small{color:#e4eeff}
 #csheet .cgrid button:active{transform:scale(.96)}
 .crSec{font-size:11px;font-weight:800;letter-spacing:.08em;color:#9cc2ff;text-transform:uppercase;margin:12px 2px 2px}
 .crLive,.crDrop{display:flex;align-items:center;gap:12px;width:100%;margin-top:10px;padding:13px 14px;border-radius:18px;color:#fff;text-align:left}
-.crLive{background:linear-gradient(135deg,#1d4fd8,#2878FF);border:1px solid #9cc2ff}.crDrop{background:#0d1f40;border:1px solid #ffffff26}
+.crLive{background:linear-gradient(135deg,#1d4fd8,#4F6BFF);border:1px solid #9cc2ff}.crDrop{background:#0d1f40;border:1px solid #ffffff26}
 .crLive>span,.crDrop>span{font-size:28px}.crLive div,.crDrop div{flex:1}.crLive b,.crDrop b{display:block;font-size:15px}.crLive small,.crDrop small{display:block;font-size:11px;color:#A8B6CC}.crLive i,.crDrop i{font-style:normal;font-size:24px;opacity:.7}
 #crRecent{display:flex;gap:8px;overflow-x:auto;margin:6px 0 0}#crRecent:empty{display:none}
 #crRecent button{flex:none;border-radius:18px;padding:7px 12px;background:#ffffff1a;color:#fff;border:1px solid #ffffff2e;font-size:13px}
@@ -580,7 +580,7 @@ body.inThread nav,body.inThread header{display:none!important}
 #sndHint{top:auto!important;bottom:150px;font-size:13px!important;padding:7px 14px!important;box-shadow:none!important;animation:none!important}
 
 #rcn{position:fixed;inset:0;z-index:100000;background:#0d1f40;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:30px}
-#rcn button{background:#2878FF;color:#fff;border:0;border-radius:24px;padding:12px 26px;font-weight:800}#rcn .ghost{background:transparent;border:1px solid #ffffff44}
+#rcn button{background:#4F6BFF;color:#fff;border:0;border-radius:24px;padding:12px 26px;font-weight:800}#rcn .ghost{background:transparent;border:1px solid #ffffff44}
 #rcn .sp{width:34px;height:34px;border:4px solid #ffffff33;border-top-color:#fff;border-radius:50%;animation:rcs 1s linear infinite}@keyframes rcs{to{transform:rotate(360deg)}}
 
 /* M46 reels: clean black, TikTok-style, no background images */
@@ -602,8 +602,8 @@ body.inThread nav,body.inThread header{display:none!important}
 #rv .rvT{display:flex;align-items:center;justify-content:space-between;padding:10px 12px}
 #rv .rvB{padding:10px 12px calc(12px + env(safe-area-inset-bottom));background:#0a1230}
 #rv .rvB button{margin:3px 4px 3px 0;border-radius:18px;padding:9px 14px;font-weight:700}
-#rv .rvB .on{background:#2878FF;color:#fff}
-.prSeg{display:flex;gap:6px}.prSeg button{flex:1;border-radius:14px;padding:11px 4px;font-weight:700;font-size:13px}.prSeg .on{background:#2878FF;color:#fff}
+#rv .rvB .on{background:#4F6BFF;color:#fff}
+.prSeg{display:flex;gap:6px}.prSeg button{flex:1;border-radius:14px;padding:11px 4px;font-weight:700;font-size:13px}.prSeg .on{background:#4F6BFF;color:#fff}
 
 /* M47 */
 #thMic.rec{background:#c0152a;color:#fff;border-color:#c0152a}
@@ -621,10 +621,10 @@ body.inThread nav,body.inThread header{display:none!important}
 .wgSt{display:flex;justify-content:space-around;text-align:center}.wgSt b{display:block;font-size:20px}.wgSt small{opacity:.8}
 
 /* M48 palette: deep blue, electric blue, electric cyan, white */
-nav button.active{color:#00D9F5!important}
-a{color:#00D9F5}
+nav button.active{color:#FF7A59!important}
+a{color:#FF7A59}
 .pfSt{display:flex;justify-content:space-around;margin:14px 0 2px;border-top:1px solid var(--line);padding-top:12px}
-.pfSt div{flex:1}.pfSt b{display:block;font-size:19px;color:#fff}.pfSt small{color:#00D9F5;font-size:11px}
+.pfSt div{flex:1}.pfSt b{display:block;font-size:19px;color:#fff}.pfSt small{color:#FF7A59;font-size:11px}
 .pfEd{margin-top:10px}.pfEd summary{cursor:pointer;list-style:none;text-align:center;padding:2px}.pfEd summary::-webkit-details-marker{display:none}
 .pfEd[open] summary{margin-bottom:8px}
 
@@ -634,8 +634,8 @@ nav button.plus small{display:none}
 .hsBar{display:flex;gap:12px;overflow-x:auto;padding:8px 2px 10px;border-bottom:1px solid var(--line);scrollbar-width:none;margin-bottom:6px}.hsBar::-webkit-scrollbar{display:none}
 .hs{flex:none;width:68px;text-align:center}.hs small{display:block;margin-top:4px;font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .hsAv{position:relative;width:62px;height:62px;margin:0 auto}.hsAv .av{width:62px;height:62px}
-.hs.ring .hsAv{padding:3px;border:2px solid #00D9F5;border-radius:50%;width:66px;height:66px;box-sizing:border-box;margin:0 auto}.hs.ring .hsAv .av{width:100%;height:100%}
-.hsAv i{position:absolute;right:-2px;bottom:-2px;width:22px;height:22px;border-radius:50%;background:#2878FF;color:#fff;font-style:normal;display:flex;align-items:center;justify-content:center;border:2px solid var(--bg);font-size:14px}
+.hs.ring .hsAv{padding:3px;border:2px solid #FF7A59;border-radius:50%;width:66px;height:66px;box-sizing:border-box;margin:0 auto}.hs.ring .hsAv .av{width:100%;height:100%}
+.hsAv i{position:absolute;right:-2px;bottom:-2px;width:22px;height:22px;border-radius:50%;background:#4F6BFF;color:#fff;font-style:normal;display:flex;align-items:center;justify-content:center;border:2px solid var(--bg);font-size:14px}
 .pc{border-bottom:8px solid #050e20;margin:0 -2px}
 .pcT{display:flex;align-items:center;gap:10px;padding:10px 2px}.pcT .nmx{flex:1;min-width:0}.pcT b{display:block}.pcT small{opacity:.8}
 .pcT button,.pcA button{background:transparent;border:0;color:#fff;font-size:20px;padding:6px;width:auto}
@@ -643,7 +643,7 @@ nav button.plus small{display:none}
 .pcM img{width:100%;max-height:72vh;object-fit:cover;display:block}
 .pcA{display:flex;align-items:center;gap:14px;padding:6px 2px}.pcA button{font-size:17px;padding:4px}.pcA .sv{margin-left:auto}
 .pcC{padding:0 2px 10px;line-height:1.45;word-break:break-word}.pcC.big{font-size:18px;padding:6px 2px 8px}
-.ht{color:#00D9F5}.hmore{color:#a9c3ff}.pcCm{padding:0 2px 10px}
+.ht{color:#FF7A59}.hmore{color:#a9c3ff}.pcCm{padding:0 2px 10px}
 .navAv{width:26px;height:26px;border-radius:50%;object-fit:cover;vertical-align:middle}
 
 .ibTop{padding:4px 2px 8px;border-bottom:1px solid var(--line);margin-bottom:10px}.ibTop h2{flex:1;margin:0;font-size:22px}.ibTop .sr{background:transparent;border:0;font-size:22px;color:#fff;width:auto}
@@ -653,14 +653,14 @@ nav button.plus small{display:none}
 .chAv{position:relative;width:54px;height:54px;margin:0 auto}.chAv .av{width:54px;height:54px}.chAv i{position:absolute;right:1px;bottom:1px;width:12px;height:12px;border-radius:50%;background:#2fd58a;border:2px solid var(--bg)}
 .chH{font-weight:800;font-size:17px;margin:6px 2px 8px}
 #inbox .ibRow{border:1px solid var(--line);background:#0d1f40;margin:0 0 10px;border-radius:16px}
-.hfTabs{display:flex;gap:8px;margin:4px 0 8px}.hfTabs button{flex:1;background:transparent;border:0;border-bottom:2px solid transparent;color:#a9c3ff;border-radius:0;padding:8px}.hfTabs button.on{color:#fff;border-bottom-color:#00D9F5}
-.pBd{display:inline-block;margin:0 2px 4px;padding:3px 10px;border-radius:999px;background:#132746;border:1px solid #00D9F5;color:#00D9F5;font-size:12px;font-weight:800}
-.pTagBar{margin:0 0 6px;padding:6px 10px;border-radius:12px;background:#132746;color:#00D9F5}
+.hfTabs{display:flex;gap:8px;margin:4px 0 8px}.hfTabs button{flex:1;background:transparent;border:0;border-bottom:2px solid transparent;color:#a9c3ff;border-radius:0;padding:8px}.hfTabs button.on{color:#fff;border-bottom-color:#FF7A59}
+.pBd{display:inline-block;margin:0 2px 4px;padding:3px 10px;border-radius:999px;background:#132746;border:1px solid #FF7A59;color:#FF7A59;font-size:12px;font-weight:800}
+.pTagBar{margin:0 0 6px;padding:6px 10px;border-radius:12px;background:#132746;color:#FF7A59}
 .chMood{display:flex;align-items:center;gap:10px;background:#132746;border-radius:16px;padding:8px 12px;margin:2px 0 10px}.chMood span{font-size:13px;font-weight:700;flex:none}
 .chMood div{display:flex;gap:6px;overflow-x:auto;flex:1;scrollbar-width:none}.chMood button{flex:none;background:#08152E;border:1px solid var(--line);border-radius:50%;width:38px;height:38px;padding:0;font-size:20px}
 
 #explore>.row{flex-wrap:wrap}#explore>.row .card.top{flex:1 1 28%;flex-direction:column;align-items:center;gap:2px;padding:10px 4px;min-width:0;text-align:center;font-size:13px;margin:0}
-.dcHead{padding:2px 2px 8px}.dcHead h2{margin:0;font-size:24px}.dcSub{color:#00D9F5;font-weight:800;letter-spacing:.12em;font-size:12px;margin:2px 0}
+.dcHead{padding:2px 2px 8px}.dcHead h2{margin:0;font-size:24px}.dcSub{color:#FF7A59;font-weight:800;letter-spacing:.12em;font-size:12px;margin:2px 0}
 .dcRow{display:flex;gap:10px;overflow-x:auto;padding:2px 0 8px;scrollbar-width:none}.dcRow::-webkit-scrollbar{display:none}
 .dcCard{flex:none;width:130px;text-align:center;background:#132746;border:1px solid var(--line);border-radius:16px;padding:12px 8px}.dcCard .av{width:54px;height:54px;margin:0 auto 6px}.dcCard b{display:block;font-size:13px}.dcCard small{display:block;font-size:11px;color:#A8B6CC;min-height:28px}.dcCard button{width:100%;margin-top:6px}
 
@@ -669,23 +669,27 @@ nav button.plus small{display:none}
 .hfTabs button{font-size:13px;padding:8px 4px}
 .dcSq{width:100%;border-radius:14px;padding:13px 14px;background:#132746;border:0;margin:4px 0 10px;box-sizing:border-box}
 .gsC{background:#132746;border:1px solid var(--line);border-radius:16px;padding:12px;margin:4px 0 8px}
-.gsH{display:flex;align-items:center;gap:8px}.gsH b{flex:1;font-size:16px}.gsH span{color:#00D9F5;font-size:12px;font-weight:800}.gsH button{background:transparent;border:0;color:#A8B6CC;width:auto;padding:2px 6px}
-.gsBar{height:6px;border-radius:3px;background:#08152E;margin:8px 0}.gsBar i{display:block;height:100%;border-radius:3px;background:#00D9F5}
-.gsR{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:#0d1f40;border:1px solid var(--line);border-radius:12px;padding:10px;margin:4px 0;color:#fff}.gsR span{font-size:20px}.gsR em{margin-left:auto;font-style:normal;color:#00D9F5}
-.pfPr{margin:6px 0 0;color:#00D9F5}a.ht{cursor:pointer;text-decoration:none}
+.gsH{display:flex;align-items:center;gap:8px}.gsH b{flex:1;font-size:16px}.gsH span{color:#FF7A59;font-size:12px;font-weight:800}.gsH button{background:transparent;border:0;color:#A8B6CC;width:auto;padding:2px 6px}
+.gsBar{height:6px;border-radius:3px;background:#08152E;margin:8px 0}.gsBar i{display:block;height:100%;border-radius:3px;background:#FF7A59}
+.gsR{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:#0d1f40;border:1px solid var(--line);border-radius:12px;padding:10px;margin:4px 0;color:#fff}.gsR span{font-size:20px}.gsR em{margin-left:auto;font-style:normal;color:#FF7A59}
+.pfPr{margin:6px 0 0;color:#FF7A59}a.ht{cursor:pointer;text-decoration:none}
 .prC{background:#132746;border:1px solid var(--line);border-radius:16px;padding:12px;margin:4px 0 8px}
-.prH{display:flex;align-items:center;margin-bottom:8px}.prH b{flex:1}.prH span{color:#00D9F5;font-weight:800;font-size:13px}
+.prH{display:flex;align-items:center;margin-bottom:8px}.prH b{flex:1}.prH span{color:#FF7A59;font-weight:800;font-size:13px}
 .prG{padding:8px 10px;background:#0d1f40;border-radius:12px;margin-bottom:8px;line-height:1.4}.prG.ok{border:1px solid #2fd58a}
 
 .sk{padding:10px 2px;border-bottom:8px solid #050e20}.skT{display:flex;gap:10px;align-items:center;margin-bottom:10px}
 .sk i{display:block;background:linear-gradient(90deg,#132746 25%,#1b3560 50%,#132746 75%);background-size:200% 100%;animation:skm 1.4s infinite;border-radius:8px}
 .skA{width:40px;height:40px;border-radius:50%!important}.skL{height:12px}.skB{height:190px}
 @keyframes skm{0%{background-position:200% 0}100%{background-position:-200% 0}}
-.dcCh{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px;scrollbar-width:none}.dcCh::-webkit-scrollbar{display:none}.dcCh button{flex:none;background:#132746;border:1px solid var(--line);border-radius:999px;padding:8px 14px;color:#fff;font-size:13px;width:auto}.dcCh button.on{background:#2878FF;border-color:#2878FF}</style></head><body>
-<div id="splashScreen"><div class="bg"></div><i class="dot" style="left:12%;top:70%;animation-delay:0.0s"></i><i class="dot" style="left:24%;top:40%;animation-delay:0.8s"></i><i class="dot" style="left:80%;top:30%;animation-delay:1.4s"></i><i class="dot" style="left:68%;top:78%;animation-delay:0.4s"></i><i class="dot" style="left:90%;top:60%;animation-delay:2.1s"></i><i class="dot" style="left:42%;top:85%;animation-delay:1.1s"></i><i class="dot" style="left:8%;top:28%;animation-delay:2.4s"></i><i class="dot" style="left:58%;top:18%;animation-delay:1.8s"></i><i class="dot" style="left:30%;top:62%;animation-delay:2.7s"></i><i class="dot" style="left:86%;top:84%;animation-delay:0.2s"></i><div class="logo"><svg viewBox="0 0 100 100" width="100%" height="100%"><path class="vp" pathLength="100" d="M27 31 L49 74 L72 33" fill="none" stroke="#f5f8ff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><g class="st"><circle cx="76" cy="21" r="7.5" fill="#00D9F5"/><path d="M76 8 Q77.6 19.4 89 21 Q77.6 22.6 76 34 Q74.4 22.6 63 21 Q74.4 19.4 76 8Z" fill="#fff"/></g></svg></div><div class="nm"><span style="animation-delay:1.90s">V</span><span style="animation-delay:2.01s">Y</span><span style="animation-delay:2.12s">B</span><span style="animation-delay:2.23s">R</span><span style="animation-delay:2.34s">I</span><span style="animation-delay:2.45s">O</span><span style="animation-delay:2.56s">N</span></div><div class="tg">CONNECT • SHARE • BELONG</div><div class="ft"><span style="animation-delay:3.60s">📸 Share your moments</span><span style="animation-delay:4.75s">🎬 Watch and make Reels</span><span style="animation-delay:5.90s">💬 Chat with friends</span><span style="animation-delay:7.05s">🪙 Earn while you create</span></div><div class="ld">Loading your vibe…</div><div class="bar"><i></i></div></div>
+.dcCh{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px;scrollbar-width:none}.dcCh::-webkit-scrollbar{display:none}.dcCh button{flex:none;background:#132746;border:1px solid var(--line);border-radius:999px;padding:8px 14px;color:#fff;font-size:13px;width:auto}.dcCh button.on{background:#4F6BFF;border-color:#4F6BFF}.dcTl{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:6px 0 4px}.dcTl button{display:flex;flex-direction:column;align-items:center;gap:4px;padding:12px 4px;font-size:12px;background:#132746;border:1px solid #1d3a66;border-radius:14px;color:#fff}.dcTl span{font-size:22px}.gsS{display:flex;align-items:center;gap:6px;padding:0;margin:4px 0 8px;background:#132746;border:1px solid #1d3a66;border-radius:14px}.gsS .gsR{flex:1;margin:0;border:0;background:none}.gsS .gsX{background:none;border:0;color:#A8B6CC;padding:10px 12px}.brand span:not(.lgBox),.auth-logo .wm{text-transform:uppercase}.top>.av:not(.big){flex:none!important;width:40px!important;height:40px!important}#reels #pulseRow,#reels #dropBar,#reels #rlL,#reels #rlStories,.reel .vTag{display:none!important}
+#rlTabs button:not([data-v=""]):not([data-v="fol"]){display:none!important}
+.reel .rlSide .rlX{display:none!important}.reel .rlSide.more .rlX{display:flex!important}
+.reel .rlSide .rlMore{font-size:24px!important;line-height:1!important}
+</style></head><body>
+<div id="splashScreen"><div class="bg"></div><i class="dot" style="left:12%;top:70%;animation-delay:0.0s"></i><i class="dot" style="left:24%;top:40%;animation-delay:0.8s"></i><i class="dot" style="left:80%;top:30%;animation-delay:1.4s"></i><i class="dot" style="left:68%;top:78%;animation-delay:0.4s"></i><i class="dot" style="left:90%;top:60%;animation-delay:2.1s"></i><i class="dot" style="left:42%;top:85%;animation-delay:1.1s"></i><i class="dot" style="left:8%;top:28%;animation-delay:2.4s"></i><i class="dot" style="left:58%;top:18%;animation-delay:1.8s"></i><i class="dot" style="left:30%;top:62%;animation-delay:2.7s"></i><i class="dot" style="left:86%;top:84%;animation-delay:0.2s"></i><div class="logo"><svg viewBox="0 0 100 100" width="100%" height="100%"><path class="vp" pathLength="100" d="M14 50 A24 24 0 1 1 62 50 A24 24 0 1 1 14 50Z" fill="none" stroke="#7C93FF" stroke-width="6"/><g class="st"><circle cx="62" cy="50" r="24" fill="none" stroke="#B6C4FF" stroke-width="6"/><path d="M50 29.2 A24 24 0 0 1 50 70.8 A24 24 0 0 1 50 29.2Z" fill="#FF7A59"/></g></svg></div><div class="nm"><span style="animation-delay:1.90s">Z</span><span style="animation-delay:2.01s">U</span><span style="animation-delay:2.12s">V</span><span style="animation-delay:2.23s">I</span><span style="animation-delay:2.34s">A</span></div><div class="tg">CONNECT • SHARE • BELONG</div><div class="ft"><span style="animation-delay:3.60s">📸 Share your moments</span><span style="animation-delay:4.75s">🎬 Watch and make Reels</span><span style="animation-delay:5.90s">💬 Chat with friends</span><span style="animation-delay:7.05s">🪙 Earn while you create</span></div><div class="ld">Loading your vibe…</div><div class="bar"><i></i></div></div>
 <div id="toast"></div>
 <section id="authScreen" style="display:none"><div class="aurora"><i></i><i></i><i></i></div><div class="gridbg"></div><div class="auth-wrap" style="max-width:480px"><div class="auth-card glass">
-<div class="auth-logo" style="display:flex;flex-direction:column;align-items:center;gap:12px"><span class="lgRing"><span class="lgBox" style="width:84px;height:84px"><svg viewBox="0 0 100 100" width="100%" height="100%"><path d="M27 31 L49 74 L72 33" fill="none" stroke="#f5f8ff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><circle cx="76" cy="21" r="7.5" fill="#00D9F5"/><path d="M76 8 Q77.6 19.4 89 21 Q77.6 22.6 76 34 Q74.4 22.6 63 21 Q74.4 19.4 76 8Z" fill="#fff"/></svg></span></span><span class="wm">VYBRION</span></div><div class="auth-sub">Feel the vibe · Share it · Belong</div>
+<div class="auth-logo" style="display:flex;flex-direction:column;align-items:center;gap:12px"><span class="lgRing"><span class="lgBox" style="width:84px;height:84px"><svg viewBox="0 0 100 100" width="100%" height="100%"><path d="M14 50 A24 24 0 1 1 62 50 A24 24 0 1 1 14 50Z" fill="none" stroke="#7C93FF" stroke-width="6"/><circle cx="62" cy="50" r="24" fill="none" stroke="#B6C4FF" stroke-width="6"/><path d="M50 29.2 A24 24 0 0 1 50 70.8 A24 24 0 0 1 50 29.2Z" fill="#FF7A59"/></svg></span></span><span class="wm">Zuvia</span></div><div class="auth-sub">Feel the vibe · Share it · Belong</div>
 <div id="retBox" class="hidden"><div style="font-size:46px">👋</div><div class="vmH" style="margin:4px 0">Welcome back</div><div class="small" id="retEm" style="margin-bottom:6px"></div></div><div class="seg" id="seg" data-m="login"><i></i><button id="tLogin" onclick="mode('login')">Login</button><button id="tReg" class="ghost" onclick="mode('reg')">Register</button></div>
 <div id="nameWrap" class="hidden fld"><span>🙂</span><input id="aName" placeholder="Full name" maxlength="40"></div>
 <div class="fld"><span>✉️</span><input id="aEmail" type="email" placeholder="Email" autocapitalize="none" autocomplete="email" maxlength="80"></div>
@@ -703,17 +707,17 @@ nav button.plus small{display:none}
 <div id="vsheet" class="hidden" style="position:fixed;inset:0;background:#000b;z-index:2000;align-items:flex-end" onclick="if(event.target===this)show('vsheet',0)"><div class="card" style="width:100%;margin:0;border-radius:20px 20px 0 0"><h3>Add a video</h3><button style="width:100%;margin:4px 0" onclick="vsrc('cam')">🎥 Record a video</button><button class="ghost" style="width:100%;margin:4px 0" onclick="vsrc('file')">🖼️ Choose from gallery</button><button class="ghost" style="width:100%;margin:4px 0" onclick="show('vsheet',0)">Cancel</button><div class="small">Videos are up to 6 seconds: short, sharp and fast to load. Or paste a YouTube link instead.</div></div></div>
 <input id="vidIn" type="file" accept="video/*" class="hidden" onchange="vFile(event)"><input id="vcamIn" type="file" accept="video/*" capture="environment" class="hidden" onchange="vFile(event)">
 <input id="fileIn" type="file" accept="image/*" class="hidden" onchange="fromFile(event)"><input id="camIn" type="file" accept="image/*" capture="environment" class="hidden" onchange="fromFile(event)">
-<div id="storyNew" class="hidden"><div class="card" style="width:100%"><h3>New story · lasts 24 hours</h3><textarea id="stText" maxlength="140" placeholder="Share a thought, mood or news" style="background:#2878FF;color:#fff"></textarea><img id="sPrev" class="pimg hidden"><button class="ghost" style="margin:3px" onclick="pick('story')">📷 Photo</button><button class="ghost" style="margin:3px" onclick="vpick('story')">🎥 Video</button><div id="sVStat" class="small"></div><div><button class="ghost" style="margin:3px;background:#2878FF" onclick="pickBg('#2878FF')">&nbsp;&nbsp;</button><button class="ghost" style="margin:3px;background:#2878FF" onclick="pickBg('#2878FF')">&nbsp;&nbsp;</button><button class="ghost" style="margin:3px;background:#2878FF" onclick="pickBg('#2878FF')">&nbsp;&nbsp;</button><button class="ghost" style="margin:3px;background:#10b981" onclick="pickBg('#10b981')">&nbsp;&nbsp;</button><button class="ghost" style="margin:3px;background:#f59e0b" onclick="pickBg('#f59e0b')">&nbsp;&nbsp;</button><button class="ghost" style="margin:3px;background:#ef4444" onclick="pickBg('#ef4444')">&nbsp;&nbsp;</button></div><div class="row"><button onclick="postStory()">Post story</button><button class="ghost" onclick="show('storyNew',0)">Cancel</button></div></div></div>
+<div id="storyNew" class="hidden"><div class="card" style="width:100%"><h3>New story · lasts 24 hours</h3><textarea id="stText" maxlength="140" placeholder="Share a thought, mood or news" style="background:#4F6BFF;color:#fff"></textarea><img id="sPrev" class="pimg hidden"><button class="ghost" style="margin:3px" onclick="pick('story')">📷 Photo</button><button class="ghost" style="margin:3px" onclick="vpick('story')">🎥 Video</button><div id="sVStat" class="small"></div><div><button class="ghost" style="margin:3px;background:#4F6BFF" onclick="pickBg('#4F6BFF')">&nbsp;&nbsp;</button><button class="ghost" style="margin:3px;background:#4F6BFF" onclick="pickBg('#4F6BFF')">&nbsp;&nbsp;</button><button class="ghost" style="margin:3px;background:#4F6BFF" onclick="pickBg('#4F6BFF')">&nbsp;&nbsp;</button><button class="ghost" style="margin:3px;background:#10b981" onclick="pickBg('#10b981')">&nbsp;&nbsp;</button><button class="ghost" style="margin:3px;background:#f59e0b" onclick="pickBg('#f59e0b')">&nbsp;&nbsp;</button><button class="ghost" style="margin:3px;background:#ef4444" onclick="pickBg('#ef4444')">&nbsp;&nbsp;</button></div><div class="row"><button onclick="postStory()">Post story</button><button class="ghost" onclick="show('storyNew',0)">Cancel</button></div></div></div>
 <div id="storyView" class="hidden" onclick="nextStory()"><div id="storyBox" style="width:100%;min-height:55vh;border-radius:20px;padding:24px;display:flex;flex-direction:column;justify-content:center"><div id="storyWho" class="small" style="color:#fff"></div><div id="storyVid" onclick="event.stopPropagation()"></div><div id="storyTxt" style="font-size:24px;font-weight:800;color:#fff;margin-top:12px;word-break:break-word"></div><div class="small" style="color:#fff;margin-top:16px">Tap to continue</div></div></div>
 <div id="appShell" class="hidden">
-<header><div class="brand"><span class="lgBox" style="width:32px;height:32px"><svg viewBox="0 0 100 100" width="100%" height="100%"><path d="M27 31 L49 74 L72 33" fill="none" stroke="#f5f8ff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><circle cx="76" cy="21" r="7.5" fill="#00D9F5"/><path d="M76 8 Q77.6 19.4 89 21 Q77.6 22.6 76 34 Q74.4 22.6 63 21 Q74.4 19.4 76 8Z" fill="#fff"/></svg></span><span>VYBRION</span></div><div style="display:flex;gap:8px;align-items:center"><div class="pill" id="streak" title="Days in a row">🔥 1</div><button id="bell" class="ghost btn-s" style="flex:none" onclick="go('notif')">🔔</button><div class="pill" id="net">connecting…</div></div></header>
+<header><div class="brand"><span class="lgBox" style="width:32px;height:32px"><svg viewBox="0 0 100 100" width="100%" height="100%"><path d="M14 50 A24 24 0 1 1 62 50 A24 24 0 1 1 14 50Z" fill="none" stroke="#7C93FF" stroke-width="6"/><circle cx="62" cy="50" r="24" fill="none" stroke="#B6C4FF" stroke-width="6"/><path d="M50 29.2 A24 24 0 0 1 50 70.8 A24 24 0 0 1 50 29.2Z" fill="#FF7A59"/></svg></span><span>Zuvia</span></div><div style="display:flex;gap:8px;align-items:center"><div class="pill" id="streak" title="Days in a row" style="display:none">🔥 1</div><div class="pill" id="net">connecting…</div><button id="bell" class="ghost btn-s" style="flex:none" onclick="go('notif')" aria-label="Notifications">🔔</button><button id="mnBtn" class="ghost btn-s" style="flex:none;font-size:20px;line-height:1;padding:8px 12px" onclick="chipTo('m:menu')" aria-label="Settings">☰</button></div></header>
 <div id="chips" style="display:none"></div>
 <main class="wrap">
 <section id="home" class="page active"><div class="row" style="align-items:center;margin:2px 0 8px"><button class="ghost btn-s" style="flex:none" onclick="dcSet('feed');chipTo('explore')">← Back</button><h3 style="margin:0;flex:1">New post</h3></div><div class="card"><div id="chInfo" class="hidden"></div><div id="pTagBar" class="pTagBar hidden"></div><textarea id="pText" placeholder="What's on your mind?" maxlength="800"></textarea><div id="stk" style="display:flex;overflow-x:auto;gap:4px"></div><img id="pPrev" class="pimg hidden"><input id="pVid" type="hidden"><div class="row"><select id="pGroup"></select><button class="ghost" onclick="pick('post')">Photo</button><button class="ghost" onclick="vpick('post')">🎥 Video</button><button onclick="publish()">Post</button></div><div id="vStat" class="small" style="margin-top:6px"></div></div>
 <div class="row" style="margin:8px 0"><button id="fAll" onclick="setFeed('all')">Everyone</button><button id="fYou" class="ghost" onclick="setFeed('you')">For you</button><button id="fFol" class="ghost" onclick="setFeed('fol')">Following</button></div>
 <div id="feed"></div></section>
 <section id="inbox" class="page"><div class="ibTop"><h2>Chat</h2><button class="sr" onclick="$('psQ3').focus()" aria-label="New chat">✎</button></div><div class="psWrap"><input id="psQ3" class="psQ" placeholder="🔍 Search chat here…" autocomplete="off" autocapitalize="none" oninput="psFind(3)"></div><div id="psR3" class="psR"></div><div id="ibBox"></div></section><section id="live" class="page"><div id="lvBox"></div></section><section id="pulse" class="page"><div class="psWrap"><input id="psQ1" class="psQ" placeholder="🔍 People and groups" autocomplete="off" autocapitalize="none" oninput="psFind(1)"></div><div id="psR1" class="psR"></div><div id="pulseBox"></div></section><section id="reels" class="page"><div id="rlAura"><i></i><i></i><i></i></div><div id="atm"></div><div id="pulseRow"></div><div id="rlL"><button id="aura" onclick="auraOpen()" aria-label="My Aura"><i id="auraLv">1</i></button><div class="pill" id="streak2">🔥 1</div></div><div id="rlTabs"><button data-v="" class="on" onclick="rlVibe('')"><span>🌈</span><u>All</u></button><button data-v="hype" onclick="rlVibe('hype')"><span>🔥</span><u>Hype</u></button><button data-v="chill" onclick="rlVibe('chill')"><span>😌</span><u>Chill</u></button><button data-v="fun" onclick="rlVibe('fun')"><span>😂</span><u>Fun</u></button><button data-v="wise" onclick="rlVibe('wise')"><span>💡</span><u>Wise</u></button><button data-v="love" onclick="rlVibe('love')"><span>💖</span><u>Love</u></button><button data-v="fol" onclick="rlVibe('fol')"><span>👥</span><u>Circle</u></button></div><div id="sndHint" class="hidden" onclick="sndOn()">🔊 Tap for sound</div><button id="dropBar" onclick="chOpen(dropId())"></button><div id="rlTop"><button onclick="chipTo('explore')" aria-label="Search">🔍</button><button id="rlMute" onclick="rlSnd(1)">🔊</button></div><div id="rlStories"><div id="storyBar" style="display:flex;gap:10px;overflow-x:auto;padding:4px 0 10px"></div></div><div id="rlBox"></div><div id="rcm" class="hidden"><div class="row" style="align-items:center"><b style="flex:1">Comments</b><button class="ghost btn-s" style="flex:none" onclick="rlCClose()">✕</button></div><div id="rcl"></div><div class="row"><input id="rci" placeholder="Add a comment" maxlength="300"><button style="flex:none" onclick="rlSend()">Send</button></div></div></section>
-<section id="explore" class="page"><div class="dcHead"><h2>Find something new</h2><div class="dcSub">FOLLOW · JOIN · CONNECT</div><div class="small">New connections enrich your Home feed</div></div><input id="sq" class="dcSq" placeholder="🔍 Search people, posts, groups" oninput="draw()"><div id="exRes"></div></section>
+<section id="explore" class="page"><div class="dcHead"><h2>Discover</h2></div><input id="sq" class="dcSq" placeholder="🔍 Search" oninput="draw()"><div id="exRes"></div></section>
 <section id="chat" class="page">
 <div id="chList"><div class="card"><div class="row"><input id="newTo" placeholder="Username to message" autocapitalize="none"><button style="flex:none" onclick="openChat($('newTo').value.trim().toLowerCase())">Open</button></div></div><div id="chConv"></div></div>
 <div id="thread" class="hidden"><div id="thHead"><button class="ghost btn-s" style="flex:none" onclick="closeChat();go('inbox')">Back</button><span id="thAv"></span><div id="thWho"><b id="thName"></b><div id="thSt" class="small"></div></div><button class="ghost btn-s" style="flex:none" onclick="thMenu()" aria-label="More">⋯</button></div><div id="thSafe" class="hidden"><button class="ghost" onclick="thRep()">🚩 Report</button><button class="ghost" onclick="thBlk()">⛔ Block</button></div><div id="thMsgs" onclick="thTap(event)"></div><button id="thDown" class="hidden" onclick="thBottom(1)" aria-label="Latest">↓<i id="thNew"></i></button><div id="thReply" class="hidden"></div><div id="cPrevBox" class="hidden" style="position:relative"><img id="cPrev" class="pimg" style="max-height:120px;width:auto"><button class="ghost btn-s" style="position:absolute;top:8px;right:8px" onclick="clearC()">✕</button></div><div id="thBar"><button class="ghost" style="flex:none" onclick="pick('chat')">📷</button><button class="ghost" style="flex:none" onclick="vpick('chat')">🎥</button><button id="thMic" class="ghost" style="flex:none" onclick="vmToggle()" aria-label="Voice message">🎤</button><input id="mText" placeholder="Message" maxlength="500" autocomplete="off" onkeydown="if(event.key==='Enter'){event.preventDefault();sendMsg()}"><button id="thSend" style="flex:none" onclick="sendMsg()" aria-label="Send">Send</button></div><div id="cVStat" class="small"></div></div></section>
@@ -725,10 +729,10 @@ nav button.plus small{display:none}
 <section id="earn" class="page"><div id="ea"></div></section>
 <section id="profile" class="page"><div id="pf"></div></section>
 </main>
-<div id="bglow"></div><div id="bloom"></div><div id="vstamp">VYBRION v61 ✓</div><nav>
+<div id="bglow"></div><div id="bloom"></div><div id="vstamp">Zuvia v73 ✓</div><nav>
 <button class="active" data-t="home" onclick="goTab('home')" aria-label="Chats">💬<small>Chats</small><i id="ibBadge"></i></button><button data-t="reels" onclick="goTab('reels')" aria-label="Reels">🎬<small>Reels</small></button><button class="plus" onclick="openCreate()" aria-label="Create"><span>＋</span></button><button data-t="circles" onclick="chipTo('explore')" aria-label="Discover">🔍<small>Discover</small><i id="cirBadge"></i></button><button data-t="me" onclick="goTab('me')" aria-label="Profile"><span id="navAv">👤</span><small>Profile</small><i id="inBadge"></i></button>
 </nav>
-<div id="chv" class="hidden"><div id="chBars"></div><div id="chTop"><div id="chTitle"></div><button onclick="chClose()" aria-label="Close">✕</button></div><div id="chStage"></div><div id="chTapL" onclick="chGo(-1)"></div><div id="chTapR" onclick="chGo(1)"></div><div id="chBot"></div></div><div id="momsheet" class="hidden" onclick="if(event.target===this)show('momsheet',0)"><div class="card" id="momBody"></div></div><div id="paysheet" class="hidden" onclick="if(event.target===this)payClose()"><div class="card" id="payBody"></div></div><div id="legal" class="hidden" style="position:fixed;inset:0;background:#000c;z-index:2100;align-items:flex-end" onclick="if(event.target===this)show('legal',0)"><div class="card" style="width:100%;margin:0;border-radius:26px 26px 0 0;background:#0b1327"><h3 id="lgT"></h3><div id="lgB" class="small" style="max-height:58vh;overflow:auto;line-height:1.5"></div><button style="width:100%;margin-top:10px" onclick="show('legal',0)">OK</button></div></div><div id="pusheet" class="hidden" onclick="if(event.target===this)show('pusheet',0)"><div class="card" id="puBody"></div></div><div id="asheet" class="hidden" onclick="if(event.target===this)auraClose()"><div class="card" id="aBody"></div></div><div id="vcheck" class="hidden"><div class="card"><div style="text-align:center"><div style="font-size:44px">✨</div><h3 style="margin:4px 0">How is your vibe today?</h3><div class="small">Pick one. Your Vybes will match your mood.</div></div><div class="vcRow" id="vcRow"></div><button class="ghost" style="width:100%;margin-top:8px" onclick="vcSkip()">Skip for now</button></div></div><div id="inst" class="card hidden"><div class="row" style="align-items:center"><div style="flex:1"><b>Install VYBRION</b><div class="small">Get the app on your home screen: full screen, faster, camera and video work best.</div></div><button style="flex:none" onclick="doInstall()">Install</button><button class="ghost btn-s" style="flex:none" onclick="hideInst()">✕</button></div></div><div id="csheet" class="hidden" onclick="if(event.target===this)show('csheet',0)"><div class="card"><div class="crGrab"></div><div class="crHead"><h3>Create</h3><button class="ghost btn-s" style="flex:none" onclick="show('csheet',0)" aria-label="Close">✕</button></div><div id="crRecent"></div><button class="crLive" onclick="crUse('live');show('csheet',0);goLive()"><span>🔴</span><div><b>Go Live</b><small>Broadcast to your friends right now</small></div><i>›</i></button><button class="crDrop" onclick="crt('drop')"><span>🎯</span><div><small>DAILY DROP</small><b id="crDropT">Answer today's prompt</b></div><i>›</i></button><div class="crSec">Share</div><div class="cgrid c3"><button data-k="photo" onclick="crt('photo')"><span>📷</span>Photo post<small>Share a moment</small></button><button data-k="video" onclick="crt('video')"><span>🎥</span>Video post<small>Show it in Reels</small></button><button data-k="text" onclick="crt('text')"><span>✏️</span>Write a post<small>Say something</small></button><button data-k="story" onclick="crt('story')"><span>⭕</span>Story<small>Gone in 24h</small></button><button data-k="pulse" onclick="crUse('pulse');show('csheet',0);pulseNew()"><span>💭</span>Pulse<small>Share your mood</small></button><button data-k="chain" onclick="crt('chain')"><span>⛓</span>Vybe Chain<small>Start a challenge</small></button></div><div class="crSec">Grow &amp; help</div><div class="cgrid c3"><button data-k="proof" onclick="crt('proof')"><span>✅</span>Proof<small>Daily update</small></button><button data-k="ripple" onclick="crt('ripple')"><span>🌊</span>Ripple<small>Start a good deed</small></button><button data-k="help" onclick="crt('help')"><span>🆘</span>Ask for help<small>Or share advice</small></button><button data-k="win" onclick="crt('win')"><span>🏆</span>Achievement<small>Share a win</small></button><button data-k="skill" onclick="crt('skill')"><span>🎓</span>Skill<small>Teach or learn</small></button><button data-k="opp" onclick="crt('opp')"><span>💼</span>Opportunity<small>Job or gig</small></button></div><div class="crSec">Plan &amp; earn</div><div class="cgrid c2"><button data-k="event" onclick="crt('event')"><span>🎉</span>Event<small>Invite friends</small></button><button data-k="group" onclick="crt('group')"><span>👥</span>Group<small>Build a crowd</small></button><button data-k="sell" onclick="crt('sell')"><span>🛍️</span>Sell something<small>List it in Market</small></button><button data-k="goal" onclick="crt('goal')"><span>🚀</span>Goal<small>Track a mission</small></button></div><button class="ghost" style="width:100%;margin-top:6px" onclick="show('csheet',0)">Cancel</button></div></div></div>
+<div id="chv" class="hidden"><div id="chBars"></div><div id="chTop"><div id="chTitle"></div><button onclick="chClose()" aria-label="Close">✕</button></div><div id="chStage"></div><div id="chTapL" onclick="chGo(-1)"></div><div id="chTapR" onclick="chGo(1)"></div><div id="chBot"></div></div><div id="momsheet" class="hidden" onclick="if(event.target===this)show('momsheet',0)"><div class="card" id="momBody"></div></div><div id="paysheet" class="hidden" onclick="if(event.target===this)payClose()"><div class="card" id="payBody"></div></div><div id="legal" class="hidden" style="position:fixed;inset:0;background:#000c;z-index:2100;align-items:flex-end" onclick="if(event.target===this)show('legal',0)"><div class="card" style="width:100%;margin:0;border-radius:26px 26px 0 0;background:#0b1327"><h3 id="lgT"></h3><div id="lgB" class="small" style="max-height:58vh;overflow:auto;line-height:1.5"></div><button style="width:100%;margin-top:10px" onclick="show('legal',0)">OK</button></div></div><div id="pusheet" class="hidden" onclick="if(event.target===this)show('pusheet',0)"><div class="card" id="puBody"></div></div><div id="asheet" class="hidden" onclick="if(event.target===this)auraClose()"><div class="card" id="aBody"></div></div><div id="vcheck" class="hidden"><div class="card"><div style="text-align:center"><div style="font-size:44px">✨</div><h3 style="margin:4px 0">How is your vibe today?</h3><div class="small">Pick one. Your Vybes will match your mood.</div></div><div class="vcRow" id="vcRow"></div><button class="ghost" style="width:100%;margin-top:8px" onclick="vcSkip()">Skip for now</button></div></div><div id="inst" class="card hidden"><div class="row" style="align-items:center"><div style="flex:1"><b>Install Zuvia</b><div class="small">Get the app on your home screen: full screen, faster, camera and video work best.</div></div><button style="flex:none" onclick="doInstall()">Install</button><button class="ghost btn-s" style="flex:none" onclick="hideInst()">✕</button></div></div><div id="csheet" class="hidden" onclick="if(event.target===this)show('csheet',0)"><div class="card"><div class="crGrab"></div><div class="crHead"><h3>Create</h3><button class="ghost btn-s" style="flex:none" onclick="show('csheet',0)" aria-label="Close">✕</button></div><div id="crRecent"></div><button class="crLive" onclick="crUse('live');show('csheet',0);goLive()"><span>🔴</span><div><b>Go Live</b><small>Broadcast to your friends right now</small></div><i>›</i></button><button class="crDrop" onclick="crt('drop')"><span>🎯</span><div><small>DAILY DROP</small><b id="crDropT">Answer today's prompt</b></div><i>›</i></button><div class="crSec">Share</div><div class="cgrid c3"><button data-k="photo" onclick="crt('photo')"><span>📷</span>Photo post<small>Share a moment</small></button><button data-k="video" onclick="crt('video')"><span>🎥</span>Video post<small>Show it in Reels</small></button><button data-k="text" onclick="crt('text')"><span>✏️</span>Write a post<small>Say something</small></button><button data-k="story" onclick="crt('story')"><span>⭕</span>Story<small>Gone in 24h</small></button><button data-k="pulse" onclick="crUse('pulse');show('csheet',0);pulseNew()"><span>💭</span>Pulse<small>Share your mood</small></button><button data-k="chain" onclick="crt('chain')"><span>⛓</span>Vybe Chain<small>Start a challenge</small></button></div><div class="crSec">Grow &amp; help</div><div class="cgrid c3"><button data-k="proof" onclick="crt('proof')"><span>✅</span>Proof<small>Daily update</small></button><button data-k="ripple" onclick="crt('ripple')"><span>🌊</span>Ripple<small>Start a good deed</small></button><button data-k="help" onclick="crt('help')"><span>🆘</span>Ask for help<small>Or share advice</small></button><button data-k="win" onclick="crt('win')"><span>🏆</span>Achievement<small>Share a win</small></button><button data-k="skill" onclick="crt('skill')"><span>🎓</span>Skill<small>Teach or learn</small></button><button data-k="opp" onclick="crt('opp')"><span>💼</span>Opportunity<small>Job or gig</small></button></div><div class="crSec">Plan &amp; earn</div><div class="cgrid c2"><button data-k="event" onclick="crt('event')"><span>🎉</span>Event<small>Invite friends</small></button><button data-k="group" onclick="crt('group')"><span>👥</span>Group<small>Build a crowd</small></button><button data-k="sell" onclick="crt('sell')"><span>🛍️</span>Sell something<small>List it in Market</small></button><button data-k="goal" onclick="crt('goal')"><span>🚀</span>Goal<small>Track a mission</small></button></div><button class="ghost" style="width:100%;margin-top:6px" onclick="show('csheet',0)">Cancel</button></div></div></div>
 <script>window.FBP=new Promise(function(res,rej){window.__fbok=res;window.__fbno=rej;setTimeout(function(){rej(new Error('timeout'))},(function(){try{return localStorage.getItem('vy_last')?150000:40000}catch(e){return 40000}})())});</script>
 <script type="module">
 try{
@@ -957,7 +961,7 @@ function reelHtml(t,p){const u=p.vid,own=p.by===me.u,isV=vOk(u),im=safeImg(p.img
  else if(im){cls+=' ph';media=`<img class="rlFg" src="${im}" alt="" onclick="rlTapN('${t}',event)">`}
  else{cls+=' ph txtc';cap='';const fs=txt.length<60?30:txt.length<160?24:txt.length<400?19:16;media=`<div class="rlTxt" style="font-size:${fs}px" onclick="rlTapN('${t}',event)"><div>${E(txt)}${link?`<br><a class="rlLink" href="${E(link)}" target="_blank" rel="noopener noreferrer">▶ Watch video</a>`:''}</div></div>`}
  return `<div class="${cls}" data-t="${t}" style="--vh:${h};--rg:linear-gradient(160deg,hsl(${h},68%,26%),hsl(${(h+10)%360},72%,12%))">${isV?`<img class="rlBg" src="${E(vPoster(u))}" alt="" onerror="this.remove()">`:im?`<img class="rlBg" src="${im}" alt="">`:''}${media}${bar}<div class="vTag">${vv?vv[1]:'✨'}</div>${p._s?`<button class="chPill" onclick="chOpen('${t}')">⛓ Watch the chain · ${chLinks(t).length}</button>`:''}
- <div class="rlSide">${p._s?`<button class="rlChain" onclick="chOpen('${t}')" aria-label="Chain">⛓<small>${chLinks(t).length}</small></button>`:''}<button class="rlLike" onpointerdown="vhold('${t}',event)" onpointerup="vrel()" onpointerleave="vrel()" onpointercancel="vrel()" oncontextmenu="return false" onclick="vclick('${t}')"></button><button class="rlCmt" onclick="rlOpenC('${t}')"></button><button class="rlShr" onclick="rlShare('${t}')" aria-label="Share">📤</button>${isV?`<button class="rlDl" onclick="rlDl('${t}')" aria-label="Download">⬇️</button>`:''}<button class="rlMom" onclick="moAddSheet('${t}')" aria-label="Add to a Moment">🗓</button>${own||ADMIN?`<button onclick="rlDel('${t}')" aria-label="Delete">🗑</button>`:`<button onclick="rep('${t}')" aria-label="Report">⚑</button>`}</div>
+ <div class="rlSide">${p._s?`<button class="rlChain" onclick="chOpen('${t}')" aria-label="Chain">⛓<small>${chLinks(t).length}</small></button>`:''}<button class="rlLike" onpointerdown="vhold('${t}',event)" onpointerup="vrel()" onpointerleave="vrel()" onpointercancel="vrel()" oncontextmenu="return false" onclick="vclick('${t}')"></button><button class="rlCmt" onclick="rlOpenC('${t}')"></button><button class="rlShr" onclick="rlShare('${t}')" aria-label="Share">📤</button><button class="rlMore" onclick="this.parentNode.classList.toggle('more')" aria-label="More">⋯</button>${isV?`<button class="rlDl rlX" onclick="rlDl('${t}')" aria-label="Download">⬇️</button>`:''}<button class="rlMom rlX" onclick="moAddSheet('${t}')" aria-label="Add to a Moment">🗓</button>${own||ADMIN?`<button class="rlX" onclick="rlDel('${t}')" aria-label="Delete">🗑</button>`:`<button class="rlX" onclick="rep('${t}')" aria-label="Report">⚑</button>`}</div>
  <div class="rlInfo"><div class="row" style="align-items:center;gap:8px;margin-bottom:6px">${av(p.by)}<div style="flex:1">${nm(p.by)}<div class="small">@${E(p.by)} · ${ago(p.ts)}</div></div>${own?'':`<button class="btn-s" style="flex:none" onclick="follow('${p.by}');rlUpdate()">${C['f_'+me.u+'_'+p.by]?'Following':'Follow'}</button>`}</div><div class="rlCap" onclick="this.classList.toggle('open')">${E(cap).replace(/(^|\s)(#[A-Za-z0-9_]{2,30})/g,'$1<b class="hsh">$2</b>')}</div></div></div>`}
 let rlRaf=0;function rlCur(){const b=$('rlBox'),c=b.getBoundingClientRect().top+b.clientHeight/2;let best=null,bd=1e9;b.querySelectorAll('.reel').forEach(r=>{const q=r.getBoundingClientRect(),d=Math.abs(q.top+q.height/2-c);if(d<bd){bd=d;best=r}});b.querySelectorAll('.reel.cur').forEach(r=>{if(r!==best)r.classList.remove('cur')});if(best){best.classList.add('cur');$('reels').style.setProperty('--ah',best.style.getPropertyValue('--vh')||270)}}
 function rlBuild(){const L=rlList();$('rlBox').innerHTML=L.map(([t,p])=>reelHtml(t,p)).join('')+(L.length>2?'<div class="rlEnd"><div><div style="font-size:46px">✨</div><b>You are all caught up</b><div class="small" style="margin:6px 0 14px">New Vybes arrive all day.</div><button onclick="rlBuild()">🔄 Show me fresh Vybes</button></div></div>':'')||`<div class="rlEmpty"><div><div style="font-size:48px">${rlM==='fol'?'🫶':'🌱'}</div>${rlM==='fol'?'Follow people to see their Vybes here.':'Nothing here yet.<br>Tap the ➕ button to post the first Vybe.'}</div></div>`;$('rlBox').scrollTop=0;rlSnd();rlUpdate();rlObserve();rlCur()}
@@ -1114,7 +1118,15 @@ function drawChips(){const sp=ALIAS[curSpec()]||curSpec(),tb=tabOf(sp),box=$('ch
  if(ov)ov.innerHTML=''}
 function chipTo(k){if(k.indexOf('m:')===0){mv=k.slice(2);mfrom='chip';pls='';cs='';msel='';go('more')}else{if(k==='profile')profUser='';go(k)}}
 function goTab(t){const sp=curSpec();if(t==='reels'&&sp==='reels'){rlBuild();return}if(t==='home'&&sp==='inbox'){scrollTo(0,0);inboxHome(1);return}if(sp===TABS[t][0][0]){scrollTo(0,0);return}chipTo(TABS[t][0][0])}
-function openCreate(){show('csheet',1);crPaint()}
+function crShape(){const c=document.querySelector('#csheet .card');if(!c||c.dataset.sh)return;c.dataset.sh='1';
+ const live=c.querySelector('.crLive'),keep=['photo','video','story'].map(k=>c.querySelector('button[data-k="'+k+'"]')).filter(Boolean);
+ const more=document.createElement('div');more.id='crMoreBox';more.className='hidden';
+ [...c.children].forEach(ch=>{if(ch.classList.contains('crGrab')||ch.classList.contains('crHead')||ch===live)return;more.appendChild(ch)});
+ const g=document.createElement('div');g.className='cgrid c3';g.id='crMain';keep.forEach(b=>g.appendChild(b));
+ const mb=document.createElement('button');mb.className='ghost';mb.id='crMoreBtn';mb.style.cssText='width:100%;margin-top:10px';mb.textContent='More ways to share ▾';
+ mb.onclick=()=>{more.classList.toggle('hidden');mb.textContent=more.classList.contains('hidden')?'More ways to share ▾':'Fewer ▴'};
+ c.appendChild(g);c.appendChild(mb);c.appendChild(more)}
+function openCreate(){crShape();show('csheet',1);crPaint()}
 function goLive(){go('live')}
 function crt(k){crUse(k);show('csheet',0);
  if(k==='text')setTimeout(()=>{const e=$('pText');if(e&&!e.value){try{e.value=localStorage.getItem('vy_dr_'+me.u)||''}catch(_){}}},200);
@@ -1170,7 +1182,7 @@ function drawProf(){const el=$('pf');if(busy(el))return;const u=profUser||me.u,r
  else h+=`<div class="row" style="margin-top:10px;justify-content:center">${ubtn(u)}<button class="ghost btn-s" style="flex:none" onclick="block('${u}')">${C['b_'+me.u+'_'+u]?'Unblock':'Block'}</button><button class="ghost btn-s" style="flex:none" onclick="muteU('${u}')">${muted(u)?'🔊':'🔇'}</button>${ADMIN?`<button class="ghost btn-s" style="flex:none" onclick="ban('${u}')">${C['n_'+u]?'Unban':'Ban'}</button>`:''}</div></div>`;
  if(!own&&$('profile').classList.contains('active'))refreshUser(u);const lk=!own?lockNote(u):'';const ph=lk+rlGrid(u)+'<h3>Posts</h3>'+(posts(p=>p.by===u).map(([t,p])=>card(t,p)).join('')||'<p class="small">No posts yet.</p>');if(own)h=h.replace('<details class="card pfEd"><summary><b>✏️ Edit profile</b></summary>',ph+'<details class="card pfEd"><summary><b>✏️ Edit profile</b></summary>');else h+=ph;el.innerHTML=h}
 function saveProf(){put('u_'+me.u,{...me,name:$('eName').value.trim()||me.u,bio:$('eBio').value.trim(),cty:cname($('eCty').value)?$('eCty').value:''});toast('Profile saved')}
-function delAcct(){if(!delArm){delArm=1;drawProf();if(mv==='menu')draw();setTimeout(()=>{delArm=0;if(me){drawProf();if(mv==='menu')draw()}},6000);return}
+function delAcct(){if(!delArm){delArm=1;drawProf();if(/^(menu|sAcc)$/.test(mv))draw();setTimeout(()=>{delArm=0;if(me){drawProf();if(/^(menu|sAcc)$/.test(mv))draw()}},6000);return}
  const u=me.u;Object.keys(C).forEach(k=>{const o=C[k],c=k.slice(0,2);if((c==='p_'&&o.by===u)||(c==='c_'&&o.by===u)||(c==='l_'&&o.u===u)||(c==='f_'&&(o.a===u||o.b===u))||(c==='j_'&&o.u===u)||(c==='k_'&&o.by===u)||(c==='b_'&&o.a===u)||(c==='m_'&&o.from===u))cmd('DEL|'+k)});delArm=0;wipeAccount(u)}
 function setEmo(e){me={...me,emo:e,photo:''};put('u_'+me.u,me);show('sheet',0);toast('Avatar updated')}
 function onNativeB64(b){if(b)gotImg('data:image/jpeg;base64,'+b)}
@@ -1202,7 +1214,7 @@ function approve(k){const q=C[k];if(!q)return;const d=864e5,now=Date.now(),it=St
  if(q.plan==='verified')put('v_'+q.by,{u:q.by,exp:now+30*d});else if(q.plan==='promote'&&it)put('s_'+it,{p:it,exp:now+3*d});else if(q.plan==='feature'&&it)put('x_'+it,{p:it,exp:now+7*d});else if(q.plan==='vip'){put('w_'+q.by,{u:q.by,exp:now+30*d});put('y_'+rid(),{u:q.by,n:50,ts:now})}else if(q.plan==='coins')put('y_'+rid(),{u:q.by,n:q.amt,ts:now});else if(q.plan==='cashout')put('z_'+rid(),{u:q.by,n:q.amt,ts:now});del(k)}
 function drawEarn(){const el=$('ea');if(busy(el))return;const mine=ent('p_').filter(([t,p])=>p.by===me.u).sort((a,b)=>b[1].ts-a[1].ts).slice(0,10);
  const myk=ent('k_').filter(([t,o])=>o.by===me.u);
- let h=`<div class="row" style="gap:8px"><div class="card top" style="flex:1" onclick="mfun('mission','rew')"><div style="font-size:26px">🚀</div><b>Goals</b></div><div class="card top" style="flex:1" onclick="mfun('shop','rew')"><div style="font-size:26px">🛍️</div><b>Shop</b></div></div><div class="card"><h2>Grow with VYBRION</h2><p class="muted">Get a verified ✓ badge, or promote a post to the top of everyone's feed.</p><p>Pay by <b>${E(PAY)}</b>, then send a request below. It is activated after payment is confirmed.</p></div><div class="card"><h3>Verified badge · KSh 200 / 30 days</h3>${act(C['v_'+me.u])?'<p class="notice">You are verified ✓</p>':'<button onclick="reqPlan(\'verified\')">Request verified</button>'}</div><div class="card"><h3>VIP · KSh 500 / 30 days</h3><p class="muted">No ads, ★ badge by your name, and 50 bonus coins.</p>${act(C['w_'+me.u])?'<p class="notice">You are VIP ★</p>':'<button onclick="reqPlan(\'vip\')">Request VIP</button>'}</div><div class="card"><h3>Promote a post · KSh 100 / 3 days</h3><select id="spPost">${mine.map(([t,p])=>`<option value="${t}">${E(p.text.slice(0,40)||'Photo post')}</option>`).join('')||'<option value="">Make a post first</option>'}</select><button onclick="reqPlan('promote')">Request promotion</button></div><div class="card"><h3>Feature a listing · KSh 50 / 7 days</h3><p class="muted">Listing is free. Featured items show first in Market.</p><select id="fkPost">${myk.map(([t,o])=>`<option value="${t}">${E(o.title.slice(0,40))}</option>`).join('')||'<option value="">List an item first</option>'}</select><button onclick="reqPlan('feature')">Request featured</button></div><div class="card"><h3>Coins &amp; gifts</h3><p class="muted">1 coin = KSh 1. Tap 🎁 on a post to give 10 coins. Creators can cash out 70% of gifts; VYBRION keeps 30%.</p><p>Your coins: <b>${spend(me.u)}</b><br>Earned from gifts: <b>${earn(me.u)}</b> coins (≈ KSh ${Math.floor(earn(me.u)*0.7)})</p><input id="coinAmt" inputmode="numeric" placeholder="Coins to buy (e.g. 100)"><button onclick="reqPlan('coins')">Request coins</button><input id="coAmt" inputmode="numeric" placeholder="Coins to cash out (min 100)"><button class="ghost" onclick="reqPlan('cashout')">Request cash-out</button></div>`;
+ let h=`<div class="row" style="gap:8px"><div class="card top" style="flex:1" onclick="mfun('mission','rew')"><div style="font-size:26px">🚀</div><b>Goals</b></div><div class="card top" style="flex:1" onclick="mfun('shop','rew')"><div style="font-size:26px">🛍️</div><b>Shop</b></div></div><div class="card"><h2>Grow with Zuvia</h2><p class="muted">Get a verified ✓ badge, or promote a post to the top of everyone's feed.</p><p>Pay by <b>${E(PAY)}</b>, then send a request below. It is activated after payment is confirmed.</p></div><div class="card"><h3>Verified badge · KSh 200 / 30 days</h3>${act(C['v_'+me.u])?'<p class="notice">You are verified ✓</p>':'<button onclick="reqPlan(\'verified\')">Request verified</button>'}</div><div class="card"><h3>VIP · KSh 500 / 30 days</h3><p class="muted">No ads, ★ badge by your name, and 50 bonus coins.</p>${act(C['w_'+me.u])?'<p class="notice">You are VIP ★</p>':'<button onclick="reqPlan(\'vip\')">Request VIP</button>'}</div><div class="card"><h3>Promote a post · KSh 100 / 3 days</h3><select id="spPost">${mine.map(([t,p])=>`<option value="${t}">${E(p.text.slice(0,40)||'Photo post')}</option>`).join('')||'<option value="">Make a post first</option>'}</select><button onclick="reqPlan('promote')">Request promotion</button></div><div class="card"><h3>Feature a listing · KSh 50 / 7 days</h3><p class="muted">Listing is free. Featured items show first in Market.</p><select id="fkPost">${myk.map(([t,o])=>`<option value="${t}">${E(o.title.slice(0,40))}</option>`).join('')||'<option value="">List an item first</option>'}</select><button onclick="reqPlan('feature')">Request featured</button></div><div class="card"><h3>Coins &amp; gifts</h3><p class="muted">1 coin = KSh 1. Tap 🎁 on a post to give 10 coins. Creators can cash out 70% of gifts; Zuvia keeps 30%.</p><p>Your coins: <b>${spend(me.u)}</b><br>Earned from gifts: <b>${earn(me.u)}</b> coins (≈ KSh ${Math.floor(earn(me.u)*0.7)})</p><input id="coinAmt" inputmode="numeric" placeholder="Coins to buy (e.g. 100)"><button onclick="reqPlan('coins')">Request coins</button><input id="coAmt" inputmode="numeric" placeholder="Coins to cash out (min 100)"><button class="ghost" onclick="reqPlan('cashout')">Request cash-out</button></div>`;
  if(ADMIN)h+='<div class="card"><h3>Admin: requests</h3>'+(ent('q_').map(([k,q])=>`<div class="listitem row"><span>@${q.by} · ${q.plan}${q.amt?' · '+q.amt+' coins'+(q.plan==='cashout'?' → PAY KSh '+Math.floor(q.amt*0.7):' → receive KSh '+q.amt):''} · ${q.plan==='cashout'?'send to ':'M-Pesa code '}<b>${E(refOf(q))}</b></span><button class="btn-s" style="flex:none" onclick="approve('${k}')">Approve</button><button class="ghost btn-s" style="flex:none" onclick="del('${k}')">Reject</button></div>`).join('')||'<p class="small">No requests.</p>')+'</div>';
  if(ADMIN)h+=adForm()+chForm()+stats();
  el.innerHTML=h}
@@ -1264,9 +1276,9 @@ function onNativePhoto(p){if(!p)return toast('No photo selected');if(p[0]==='/')
  try{fetch(p).then(r=>r.blob()).then(viaBlob).catch(()=>{try{const x=new XMLHttpRequest();x.open('GET',p);x.responseType='blob';x.onload=()=>viaBlob(x.response);x.onerror=()=>gotImg(p);x.send()}catch(e){gotImg(p)}})}catch(e){gotImg(p)}}
 function fromFile(e){const f=e.target.files[0];e.target.value='';if(!f)return;if(f.type&&!/^image\//.test(f.type))return toast('Please choose a photo');if(f.size>40e6)return toast('That photo is too big. Choose a smaller one.');const r=new FileReader();r.onerror=()=>toast('Could not open that photo');r.onload=()=>gotImg(r.result);r.readAsDataURL(f)}
 const MEM={},LS=(k,v)=>{try{if(v===undefined)return localStorage.getItem('uq_'+k);localStorage.setItem('uq_'+k,v)}catch(e){if(v===undefined)return MEM[k];MEM[k]=v}};
-let nSeen=0,ctimer=0,sbg='#2878FF',sv=null;
+let nSeen=0,ctimer=0,sbg='#4F6BFF',sv=null;
 const refs=u=>ent('u_').filter(([k,o])=>o.ref===u).length;
-const SBG=['#2878FF','#2878FF','#2878FF','#10b981','#f59e0b','#ef4444'];
+const SBG=['#4F6BFF','#4F6BFF','#4F6BFF','#10b981','#f59e0b','#ef4444'];
 const nmx=u=>E(U(u).name||u);
 /* notifications */
 function notifs(){const L=[],mine=new Set(ent('p_').filter(([t,p])=>p.by===me.u).map(([t])=>t));
@@ -1277,7 +1289,7 @@ function notifs(){const L=[],mine=new Set(ent('p_').filter(([t,p])=>p.by===me.u)
  ent('h_').forEach(([k,o])=>{if(o.to===me.u)L.push({ts:o.ts,t:nmx(o.from)+' sent you a gift 🎁 ('+o.n+' coins)'})});
  return L.sort((a,b)=>b.ts-a.ts).slice(0,40)}
 function drawNotif(){const L=notifs(),seen=+LS('seen')||0,n=L.filter(x=>x.ts>seen).length;$('bell').textContent='🔔'+(n?' '+n:'');const ib=$('inBadge');if(ib){ib.textContent=n>99?'99+':n;ib.style.display=n?'inline-block':'none'}
- if($('notif').classList.contains('active'))$('nt').innerHTML='<h3>Notifications</h3>'+(L.map(x=>`<div class="card"${x.ts>nSeen?' style="border-color:#2878FF"':''}>${x.t}<div class="small">${ago(x.ts)}</div></div>`).join('')||'<div class="card muted">Nothing yet.</div>')}
+ if($('notif').classList.contains('active'))$('nt').innerHTML='<h3>Notifications</h3>'+(L.map(x=>`<div class="card"${x.ts>nSeen?' style="border-color:#4F6BFF"':''}>${x.t}<div class="small">${ago(x.ts)}</div></div>`).join('')||'<div class="card muted">Nothing yet.</div>')}
 /* stories */
 function stories(){return ent('o_').filter(([k,o])=>Date.now()-o.ts<864e5&&!blocked(o.by))}
 function drawStories(){const b=$('storyBar'),by={};if(!b)return;stories().forEach(([k,o])=>{(by[o.by]=by[o.by]||[]).push(o)});
@@ -1297,7 +1309,7 @@ function badgesHtml(u){const ps=ent('p_').filter(([t,p])=>p.by===u).map(([t])=>t
  if(act(C['v_'+u]))b.push('✓ Verified');if(act(C['w_'+u]))b.push('★ VIP');if(ps.length>=5&&lk>=25)b.push('🎨 Top Creator');if(fo>=10)b.push('🌟 Social Star');if(sum('h_',o=>o.from===u)>=50)b.push('🎁 Generous');if(streak(u)>=7)b.push('🔥 Streak Master');const mc=ent('mc_').filter(([k,o])=>o.u===u).length;if(mc>=1)b.push('🏁 Mission Finisher');if(mc>=5)b.push('🚀 Mission Master');if(refs(u)>=3)b.push('🤝 Connector');
  return b.length?`<div style="margin-top:8px">${b.map(x=>`<span class="pill" style="margin:2px">${x}</span>`).join('')}</div>`:''}
 /* settings, theme, language */
-const SW={'Home':'Nyumbani','Explore':'Gundua','Chat':'Gumzo','Groups':'Vikundi','Market':'Soko','Earn':'Pata','Me':'Mimi','Post':'Chapisha','Photo':'Picha','Everyone':'Wote','Following':'Wanaofuata','Login':'Ingia','Sign up':'Jisajili','Save':'Hifadhi','Send':'Tuma','Follow':'Fuata','Message':'Ujumbe','Join':'Jiunge','Leave':'Ondoka','Delete':'Futa','Report':'Ripoti','Back':'Rudi','Open':'Fungua','Create':'Tengeneza','List it':'Weka sokoni','Sign out':'Toka','People':'Watu','Settings':'Mipangilio','Notifications':'Arifa','Your story':'Hadithi yako','Create a group':'Tengeneza kikundi','Sell something':'Uza kitu','Edit profile':'Hariri wasifu','Change photo':'Badilisha picha','Message seller':'Mtumie muuzaji','Request coins':'Omba sarafu','Publish':'Chapisha','Mood today':'Hali leo','Trending':'Maarufu','Unfollow':'Acha kufuata','Following ':'Unafuata','Block':'Zuia','Unblock':'Ondoa kizuizi','Cancel':'Ghairi','Remove':'Ondoa','Grow with VYBRION':'Kua na VYBRION','Coins & gifts':'Sarafu na zawadi','Nothing yet.':'Bado hakuna.','Add a photo':'Ongeza picha','Password':'Nenosiri','Username':'Jina la mtumiaji','Display name':'Jina la kuonyesha','Invite code':'Msimbo wa mwaliko'},
+const SW={'Home':'Nyumbani','Explore':'Gundua','Chat':'Gumzo','Groups':'Vikundi','Market':'Soko','Earn':'Pata','Me':'Mimi','Post':'Chapisha','Photo':'Picha','Everyone':'Wote','Following':'Wanaofuata','Login':'Ingia','Sign up':'Jisajili','Save':'Hifadhi','Send':'Tuma','Follow':'Fuata','Message':'Ujumbe','Join':'Jiunge','Leave':'Ondoka','Delete':'Futa','Report':'Ripoti','Back':'Rudi','Open':'Fungua','Create':'Tengeneza','List it':'Weka sokoni','Sign out':'Toka','People':'Watu','Settings':'Mipangilio','Notifications':'Arifa','Your story':'Hadithi yako','Create a group':'Tengeneza kikundi','Sell something':'Uza kitu','Edit profile':'Hariri wasifu','Change photo':'Badilisha picha','Message seller':'Mtumie muuzaji','Request coins':'Omba sarafu','Publish':'Chapisha','Mood today':'Hali leo','Trending':'Maarufu','Unfollow':'Acha kufuata','Following ':'Unafuata','Block':'Zuia','Unblock':'Ondoa kizuizi','Cancel':'Ghairi','Remove':'Ondoa','Grow with Zuvia':'Kua na Zuvia','Coins & gifts':'Sarafu na zawadi','Nothing yet.':'Bado hakuna.','Add a photo':'Ongeza picha','Password':'Nenosiri','Username':'Jina la mtumiaji','Display name':'Jina la kuonyesha','Invite code':'Msimbo wa mwaliko'},
  SWP={"What's on your mind?":'Una nini akilini?','Search people, posts, groups':'Tafuta watu, machapisho, vikundi','Message':'Ujumbe','Write a comment':'Andika maoni','Group name':'Jina la kikundi','Username to message':'Jina la mtumiaji'};
 function applyLang(){const sw=LS('lang')==='sw';
  document.querySelectorAll('button,h2,h3,label,.pill,nav button').forEach(e=>e.childNodes.forEach(n=>{if(n.nodeType!==3)return;const t=n.textContent.trim();if(n._o===undefined&&SW[t])n._o=n.textContent;if(n._o!==undefined){const k=n._o.trim();n.textContent=sw?n._o.replace(k,SW[k]||k):n._o}}));
@@ -1306,7 +1318,7 @@ function applyTheme(){document.documentElement.classList.toggle('light',LS('them
 function setTheme(){LS('theme',LS('theme')==='light'?'dark':'light');applyTheme();draw()}
 function setLang(){LS('lang',LS('lang')==='sw'?'en':'sw');draw()}
 function blockedList(){return Object.keys(C).filter(k=>k.indexOf('b_'+me.u+'_')===0).map(k=>k.slice(('b_'+me.u+'_').length))}
-function settingsCard(){const bl=blockedList();return `<div class="card"><h3>⚙️ Settings</h3><div class="row"><button class="ghost" onclick="setTheme()">Theme: ${LS('theme')==='light'?'Light':'Dark'}</button><button class="ghost" onclick="setLang()">Language: ${LS('lang')==='sw'?'Kiswahili':'English'}</button></div><div class="row" style="margin-top:8px"><button class="ghost" onclick="appInvite()">📲 Invite friends</button></div><p class="small">Referral: friends who sign up with your username <b>${me.u}</b> earn you 20 coins each (${refs(me.u)} so far).</p></div>${moreCard()}<div class="card"><h3>⛔ Blocked people</h3>${bl.length?'<div class="lvMem">'+bl.map(u=>`<span onclick="block('${E(u)}');drawProf()">@${E(u)} ✕</span>`).join('')+'</div><div class="small">Tap a name to unblock.</div>':'<div class="small">You have not blocked anyone.</div>'}</div><div class="card"><h3>📖 Rules &amp; help</h3><div class="row"><button class="ghost" onclick="legal('c')">🤝 Community rules</button></div><div class="row" style="margin-top:8px"><button class="ghost" onclick="legal('t')">📜 Terms</button><button class="ghost" onclick="legal('p')">🔒 Privacy</button></div><p class="small">See something wrong? Tap 🚩 on a post, or ⋯ in a chat, to report it.</p></div><div class="card"><h3>ℹ️ About</h3><p class="small">VYBRION v46 · Built in Nairobi by Brian · © 2026 VYBRION. All rights reserved.<br>Your data is stored with Firebase; videos with Cloudinary.</p></div>`}
+function settingsCard(){const bl=blockedList();return `<div class="card"><h3>⚙️ Settings</h3><div class="row"><button class="ghost" onclick="setTheme()">Theme: ${LS('theme')==='light'?'Light':'Dark'}</button><button class="ghost" onclick="setLang()">Language: ${LS('lang')==='sw'?'Kiswahili':'English'}</button></div><div class="row" style="margin-top:8px"><button class="ghost" onclick="appInvite()">📲 Invite friends</button></div><p class="small">Referral: friends who sign up with your username <b>${me.u}</b> earn you 20 coins each (${refs(me.u)} so far).</p></div>${moreCard()}<div class="card"><h3>⛔ Blocked people</h3>${bl.length?'<div class="lvMem">'+bl.map(u=>`<span onclick="block('${E(u)}');drawProf()">@${E(u)} ✕</span>`).join('')+'</div><div class="small">Tap a name to unblock.</div>':'<div class="small">You have not blocked anyone.</div>'}</div><div class="card"><h3>📖 Rules &amp; help</h3><div class="row"><button class="ghost" onclick="legal('c')">🤝 Community rules</button></div><div class="row" style="margin-top:8px"><button class="ghost" onclick="legal('t')">📜 Terms</button><button class="ghost" onclick="legal('p')">🔒 Privacy</button></div><p class="small">See something wrong? Tap 🚩 on a post, or ⋯ in a chat, to report it.</p></div><div class="card"><h3>ℹ️ About</h3><p class="small">Zuvia v46 · Built in Nairobi by Brian · © 2026 Zuvia. All rights reserved.<br>Your data is stored with Firebase; videos with Cloudinary.</p></div>`}
 /* trending + challenges */
 function trending(){const c={},w=Date.now()-7*864e5;ent('p_').forEach(([t,p])=>{if(p.ts>w)(p.text.match(/#[A-Za-z0-9_]{2,30}/g)||[]).forEach(h=>{h=h.toLowerCase();c[h]=(c[h]||0)+1})});return Object.entries(c).sort((a,b)=>b[1]-a[1]).slice(0,8)}
 function trendHtml(){const t=trending();return t.length?'<h3>Trending</h3>'+t.map(([h,n])=>`<button class="ghost btn-s" style="margin:2px" onclick="$('sq').value='${h}';draw()">${E(h)} · ${n}</button>`).join(''):''}
@@ -1323,7 +1335,7 @@ function saveCache(){if(!me)return;try{const o={__u:me.u},ps=ent('p_').sort((a,b
 function loadCache(){try{const o=JSON.parse(LS('cache')||'{}');if(o.__u!==me.u)return;Object.keys(o).forEach(k=>{if(k!=='__u'&&!C[k])C[k]=o[k]})}catch(e){}}
 
 /* ===== v21: For You, Fun, Hub, Learn, Shop, Events, Playlists, Write together ===== */
-const SHOP=[['th_ocean','theme','Ocean theme',30,'#2878FF'],['th_sunset','theme','Sunset theme',30,'#f97316'],['th_forest','theme','Forest theme',30,'#10b981'],['fr_gold','frame','Gold frame',40,'#fbbf24'],['fr_pink','frame','Pink frame',40,'#2878FF'],['st_party','stickers','Party stickers',20,'🎉🥳🎈🎂🎁'],['st_love','stickers','Love stickers',20,'❤️😍💖💘🌹']];
+const SHOP=[['th_ocean','theme','Ocean theme',30,'#4F6BFF'],['th_sunset','theme','Sunset theme',30,'#f97316'],['th_forest','theme','Forest theme',30,'#10b981'],['fr_gold','frame','Gold frame',40,'#fbbf24'],['fr_pink','frame','Pink frame',40,'#4F6BFF'],['st_party','stickers','Party stickers',20,'🎉🥳🎈🎂🎁'],['st_love','stickers','Love stickers',20,'❤️😍💖💘🌹']];
 let mv='hub',pls='',cs='';
 const owns=id=>ent('sh_').some(([k,o])=>o.u===me.u&&o.item===id);
 function buy(id){const it=SHOP.find(x=>x[0]===id);if(!it||owns(id))return;if(spend(me.u)<it[3])return toast('Not enough coins. Buy coins in Earn.');put('sh_'+rid(),{u:me.u,item:id,n:it[3],ts:Date.now()});toast('Purchased!')}
@@ -1338,14 +1350,14 @@ function ranked(fol){const mt=myTags(me.u);ent('l_').forEach(([k,o])=>{if(o.u===
   const sc=lk*2+h.filter(x=>mt.has(x)).length*3+(fol.has(p.by)?4:0)+(mg.has(p.g)?2:0)+(low&&h.some(x=>/#(joy|funny|motivation|vibes)/.test(x))?3:0)-(Date.now()-p.ts)/36e5/6;return [t,p,sc]}).sort((a,b)=>b[2]-a[2]).slice(0,60).map(x=>[x[0],x[1]])}
 function mgo(v){mv=v;mfrom='hub';pls='';cs='';msel='';draw()}
 function drawMore(){const el=$('mo');if(!el||busy(el))return;const BK={sv:['profile','← Profile'],fun:['m:joy','← Play'],play:['m:joy','← Play'],ppl:['explore','← People'],rew:['earn','← Rewards']},back=mfrom==='chip'?'':BK[mfrom]?`<button class="ghost btn-s" onclick="chipTo('${BK[mfrom][0]}')">${BK[mfrom][1]}</button>`:'<button class="ghost btn-s" onclick="mgo(\'hub\')">← Everything</button>';let h='';
- if(mv==='hub'||mv==='menu')h=menuHtml();
+ if(mv==='hub'||mv==='menu')h=menuHtml();else if(/^s(Pref|Priv|Wal|Acc)$/.test(mv))h=subHtml(mv);
  else if(mv==='joy')h=back+'<div class="row" style="gap:8px"><div class="card top" style="flex:1" onclick="mfun(\'academy\',\'play\')"><div style="font-size:26px">🎓</div><b>Learn</b></div><div class="card top" style="flex:1" onclick="mfun(\'lists\',\'play\')"><div style="font-size:26px">🎵</div><b>Playlists</b></div><div class="card top" style="flex:1" onclick="mfun(\'co\',\'play\')"><div style="font-size:26px">✍️</div><b>Write</b></div></div><h3>Fun 🎭</h3>'+(posts(p=>p.vid||p.img||/#(joy|meme|funny|fun|motivation|vibes)/i.test(p.text)).map(([t,p])=>card(t,p)).join('')||'<div class="card muted">Nothing here yet. Post a video link, a photo, or use #joy #meme #funny.</div>');
  else if(mv==='connect')h=back+connectHtml();else if(mv==='academy')h=back+academyHtml();else if(mv==='shop')h=back+shopHtml();else if(mv==='events')h=back+eventsHtml();else if(mv==='lists')h=back+listsHtml();else if(mv==='co')h=back+coHtml();else if(mv==='mission')h=back+missionsHtml();else if(mv==='watch')h=back+watchHtml();else if(mv==='saved')h=back+savedHtml();else if(mv==='skills')h=back+skillsHtml();else if(mv==='creators')h=back+creatorsHtml();else if(mv==='countries')h=back+ctyHtml();
  el.innerHTML=h}
 function connectHtml(){const mt=myTags(me.u),mg=new Set(ent('j_').filter(([k,o])=>o.u===me.u).map(([k,o])=>o.g)),md=C['d_'+me.u+'_'+day(new Date())],fol=new Set(ent('f_').filter(([k,o])=>o.a===me.u).map(([k,o])=>o.b));
  const L=ent('u_').map(([k,o])=>o).filter(o=>o.u!==me.u&&!blocked(o.u)&&!fol.has(o.u)).map(o=>{let sc=0,why=[];const t=[...myTags(o.u)].filter(x=>mt.has(x));if(t.length){sc+=2*t.length;why.push(t.slice(0,2).join(' '))}
   const g=ent('j_').filter(([k,j])=>j.u===o.u&&mg.has(j.g)).length;if(g){sc+=3*g;why.push('same group')}const d=C['d_'+o.u+'_'+day(new Date())];if(md&&d&&d.m===md.m){sc+=2;why.push('same mood today '+d.m)}return {o,sc,why}}).sort((a,b)=>b.sc-a.sc).slice(0,12);
- return '<h3>Match 🤝</h3><p class="small">People who share your hashtags, groups or mood.</p>'+(L.map(x=>`<div class="card"><div class="top">${av(x.o.u)}<div>${nm(x.o.u)}<div class="small">${x.why.length?E(x.why.join(' · ')):'New to VYBRION'}</div></div></div><div class="row" style="margin-top:8px">${ubtn(x.o.u)}</div></div>`).join('')||'<div class="card muted">No suggestions yet.</div>')}
+ return '<h3>Match 🤝</h3><p class="small">People who share your hashtags, groups or mood.</p>'+(L.map(x=>`<div class="card"><div class="top">${av(x.o.u)}<div>${nm(x.o.u)}<div class="small">${x.why.length?E(x.why.join(' · ')):'New to Zuvia'}</div></div></div><div class="row" style="margin-top:8px">${ubtn(x.o.u)}</div></div>`).join('')||'<div class="card muted">No suggestions yet.</div>')}
 const enrolled=id=>!!C['en_'+id+'_'+me.u];
 function academyHtml(){let h='<h3>Learn 🎓</h3>';
  if(cs&&C[cs]){const c=C[cs],ok=c.price<=0||enrolled(cs)||ADMIN;h+=`<button class="ghost btn-s" onclick="cs='';draw()">← Courses</button><div class="card">${safeImg(c.img)?`<img loading="lazy" decoding="async" class="pimg" src="${safeImg(c.img)}" onclick="zoom(this.src)">`:''}<b>${E(c.title)}</b><p class="muted">${E(c.desc)}</p>${ok?`<div class="post">${E(c.body)}</div>`:`<p>${c.price} coins</p><button onclick="enroll('${cs}')">Unlock for ${c.price} coins</button>`}</div>`}
@@ -1387,7 +1399,7 @@ function celebrate(id){const m=C[id];if(!m||!mMembers(id).includes(me.u)||mDone(
  put('p_'+rid(),{by:me.u,text:'🏁 I completed the mission "'+m.title+'"! 🎉'+(r?' '+r[1].text:'')+' #missionloop',img:'',vid:'',ts:Date.now(),g:''});toast('🎉 Mission complete! Shared to your feed')}
 function missionsHtml(){
  if(msel&&C[msel]){const m=C[msel],mem=mMembers(msel),joined=mem.includes(me.u),n=m.steps.length,my=mDone(msel,me.u),pct=mPct(msel),R=ent('mr_').filter(([k,o])=>o.m===msel).sort((a,b)=>b[1].ts-a[1].ts),tot=R.reduce((a,[k,o])=>a+(+o.amt||0),0),celeb=!!C['mc_'+msel+'_'+me.u];
-  return `<button class="ghost btn-s" onclick="msel='';draw()">← Missions</button><div class="card"><span class="pill">${E(MCAT[m.cat]||'Mission')}</span><h3>${E(m.title)}</h3><p class="muted">${E(m.desc)}</p><div class="small">by ${nm(m.by)} · ${mem.length} member${mem.length==1?'':'s'}</div><div style="background:#142347;border-radius:8px;height:12px;margin:10px 0"><div style="width:${pct}%;height:12px;border-radius:8px;background:linear-gradient(90deg,#2878FF,#00D9F5)"></div></div><div class="small">Team progress ${pct}%${tot?' · KSh '+tot+' earned together':''}</div>${joined?`<button class="ghost btn-s" style="margin-top:8px" onclick="leaveM('${msel}')">Leave</button>`:`<button style="margin-top:8px" onclick="joinM('${msel}')">Join this mission</button>`}</div>`
+  return `<button class="ghost btn-s" onclick="msel='';draw()">← Missions</button><div class="card"><span class="pill">${E(MCAT[m.cat]||'Mission')}</span><h3>${E(m.title)}</h3><p class="muted">${E(m.desc)}</p><div class="small">by ${nm(m.by)} · ${mem.length} member${mem.length==1?'':'s'}</div><div style="background:#142347;border-radius:8px;height:12px;margin:10px 0"><div style="width:${pct}%;height:12px;border-radius:8px;background:linear-gradient(90deg,#4F6BFF,#FF7A59)"></div></div><div class="small">Team progress ${pct}%${tot?' · KSh '+tot+' earned together':''}</div>${joined?`<button class="ghost btn-s" style="margin-top:8px" onclick="leaveM('${msel}')">Leave</button>`:`<button style="margin-top:8px" onclick="joinM('${msel}')">Join this mission</button>`}</div>`
   +(joined?`<div class="card"><h3>Your steps (${my}/${n})</h3>${m.steps.map((s,i)=>`<div class="listitem row" onclick="stepM('${msel}',${i})"><span>${C['mp_'+msel+'_'+me.u+'_'+i]?'✅':'⬜'} ${E(s)}</span></div>`).join('')}${my>=n?(celeb?'<p class="notice">🏁 You finished this mission!</p>':`<button onclick="celebrate('${msel}')">🎉 Celebrate &amp; share</button>`):''}</div>`:'')
   +(joined&&my>=n?`<div class="card"><h3>Record your result</h3><textarea id="mrT" placeholder="What happened? What did you achieve or learn?" maxlength="200"></textarea>${m.cat===0?'<input id="mrA" placeholder="Amount earned or sold (KSh, optional)" inputmode="numeric">':''}${attHtml('mr')}<button onclick="addResult('${msel}')">Save result</button></div>`:'')
   +'<h3>Results</h3>'+(R.map(([k,o])=>`<div class="card"><div class="top">${av(o.u)}<div>${nm(o.u)}<div class="small">${ago(o.ts)}</div></div>${o.amt?`<span class="pill" style="flex:none">KSh ${E(o.amt)}</span>`:''}</div><div class="post">${E(o.text)}</div>${safeImg(o.img)?`<img loading="lazy" decoding="async" class="pimg" src="${safeImg(o.img)}" onclick="zoom(this.src)">`:''}</div>`).join('')||'<p class="small">No results yet.</p>')
@@ -1456,9 +1468,9 @@ function pulseHome(force){const b=$('pulseBox');if(!b||!me)return;if(busy(b))ret
  const first=E((me.name||me.u).split(' ')[0]),hr=new Date().getHours(),hi=hr<12?'☀️':hr<18?'👋':'🌙';
  const faces=[['','🌈']].concat(VIBES.map(v=>[v[0],v[1]])).map(f=>`<button class="${PHM.k===f[0]?'on':''}" onclick="pulseFace('${f[0]}')" aria-label="mood">${f[1]}</button>`).join('');
  /* circles: my vibe + people with a Pulse + online people */
- const seen=new Set([me.u]),circ=[`<button class="phC mine" onclick="pulseNew()" aria-label="New vibe"><div class="phR" style="--a:#2878FF;--b:#00D9F5">${av(me.u)}<em>＋</em></div><span>${first}</span></button>`];
+ const seen=new Set([me.u]),circ=[`<button class="phC mine" onclick="pulseNew()" aria-label="New vibe"><div class="phR" style="--a:#4F6BFF;--b:#FF7A59">${av(me.u)}<em>＋</em></div><span>${first}</span></button>`];
  all.forEach(([t,p])=>{if(seen.has(p.by))return;seen.add(p.by);const v=vInfo(p._pl);circ.push(`<button class="phC" onclick="pulseOpen('${t}')"><div class="phR" style="--a:hsl(${v[3]},90%,60%);--b:hsl(${(v[3]+10)%360},90%,55%)">${av(p.by)}<em>${v[1]}</em></div><span>${E(p.by)}</span></button>`)});
- Object.keys(ONL||{}).filter(u=>onlineU(u)&&!seen.has(u)).slice(0,14).forEach(u=>{seen.add(u);circ.push(`<button class="phC" onclick="openProf('${E(u)}')"><div class="phR" style="--a:#34d399;--b:#00D9F5">${av(u)}</div><span>${E(u)}</span></button>`)});
+ Object.keys(ONL||{}).filter(u=>onlineU(u)&&!seen.has(u)).slice(0,14).forEach(u=>{seen.add(u);circ.push(`<button class="phC" onclick="openProf('${E(u)}')"><div class="phR" style="--a:#34d399;--b:#FF7A59">${av(u)}</div><span>${E(u)}</span></button>`)});
  /* feed: posts + pulses, newest first */
  const pcard=([t,p])=>{const v=vInfo(p._pl),n=ent('l_').filter(([k,o])=>o.p===t).length,nmx=E(U(p.by).name||p.by);return `<button class="phb${onlineU(p.by)?' on':''}" style="--h:${v[3]}" onclick="pulseOpen('${t}')"><div class="phE">${v[1]}</div><i>${E(p.text.slice(0,120))}</i><div class="phM"><span>${nmx}</span><span>${n?'⚡'+n+' · ':''}${ago(p.ts)}</span></div></button>`};
  const qcard=([t,p])=>{let h=card(t,p);if(p.vid&&vOk(p.vid))h=h.replace(/<video[\s\S]*?<\/video>/,`<div class="phVid" onclick="pulseReel('${t}')"><img src="${E(vPoster(p.vid))}" alt="" onerror="this.remove()"><span>▶</span></div>`);if(!safeImg(p.img)&&!p.vid){const vk=vibeOf(p),hue=vk?vInfo(vk)[3]:([...p.by].reduce((a,c)=>a+c.charCodeAt(0),0)*37)%360;h=h.replace('<div class="card">',`<div class="card phtx" style="--h:${hue}">`)}return h};
@@ -1611,9 +1623,9 @@ async function knockSync(){if(!me||!MYUID)return;try{const F=await FBP,tk=await 
 async function knockStart(){if(!me||!MYUID||KN.uid===MYUID)return;try{const F=await FBP;if(!F.onValue)return;KN.uid=MYUID;if(KN.off)try{KN.off()}catch(_){}
  KN.off=F.onValue(F.ref(F.db,'knock/'+MYUID),()=>{clearTimeout(KN.t);KN.t=setTimeout(knockSync,120)},()=>{})}catch(_){KN.uid=''}}
 setInterval(function(){try{if(me&&MYUID&&KN.uid!==MYUID)knockStart()}catch(_){}},2000);
-function ageAsk(){if(!me||$('ageOv'))return;const d=document.createElement('div');d.id='ageOv';d.style.cssText='position:fixed;inset:0;z-index:5000;background:var(--bg);display:grid;place-items:center;padding:24px;text-align:center';d.innerHTML='<div style="max-width:380px"><div style="font-size:60px">🔞</div><div class="vmH">Confirm your age</div><p class="vmP">VYBRION is for adults. You must be 18 or older to use chat, calls and Vybe Match.</p><button style="width:100%;font-size:18px;padding:16px" onclick="ageYes()">I am 18 or older</button><button class="ghost" style="width:100%;margin-top:10px" onclick="ageNo()">I am under 18</button></div>';document.body.appendChild(d)}
+function ageAsk(){if(!me||$('ageOv'))return;const d=document.createElement('div');d.id='ageOv';d.style.cssText='position:fixed;inset:0;z-index:5000;background:var(--bg);display:grid;place-items:center;padding:24px;text-align:center';d.innerHTML='<div style="max-width:380px"><div style="font-size:60px">🔞</div><div class="vmH">Confirm your age</div><p class="vmP">Zuvia is for adults. You must be 18 or older to use chat, calls and Vybe Match.</p><button style="width:100%;font-size:18px;padding:16px" onclick="ageYes()">I am 18 or older</button><button class="ghost" style="width:100%;margin-top:10px" onclick="ageNo()">I am under 18</button></div>';document.body.appendChild(d)}
 function ageYes(){try{localStorage.setItem('age18_'+me.u,'1')}catch(_){}const d=$('ageOv');if(d)d.remove()}
-function ageNo(){const d=$('ageOv');if(d)d.remove();signOut();setTimeout(()=>toast('VYBRION is for people 18 and older.'),300)}
+function ageNo(){const d=$('ageOv');if(d)d.remove();signOut();setTimeout(()=>toast('Zuvia is for people 18 and older.'),300)}
 /* ---- M30 Vybe Match ---- */
 function vmGo2(m){let a=0;try{a=localStorage.getItem('vm18_'+me.u)}catch(_){}vmOpen();vmGo(m)}
 
@@ -1621,7 +1633,7 @@ const VM={on:0,mood:'',t:0,hb:0,busy:0,t0:0,w:null};
 function vmMoodName(m){const v=VIBES.find(x=>x[0]===m);return v?v[1]+' '+v[2]:m}
 let VMQ='';function vm18(){try{localStorage.setItem('vm18_'+me.u,'1')}catch(_){}const q=VMQ;VMQ='';vmOpen();if(q)vmGo(q)}
 function vmOpen(){if(!me)return;let ok=0,a18=0;try{ok=localStorage.getItem('vm_ok_'+me.u);a18=localStorage.getItem('vm18_'+me.u)}catch(_){}
- if(0){$('vmBody').innerHTML='<div style="font-size:60px">💞</div><div class="vmH">Vybe Match is for adults</div><p class="vmP">You will be matched with another VYBRION user you do not know. You must be 18 or older to use it.</p><button style="width:100%;font-size:18px;padding:16px" onclick="vm18()">I am 18 or older</button><button class="ghost" style="width:100%;margin-top:10px" onclick="vmClose()">No, go back</button><div class="vmNote"></div>';show('vmOv',1);return}
+ if(0){$('vmBody').innerHTML='<div style="font-size:60px">💞</div><div class="vmH">Vybe Match is for adults</div><p class="vmP">You will be matched with another Zuvia user you do not know. You must be 18 or older to use it.</p><button style="width:100%;font-size:18px;padding:16px" onclick="vm18()">I am 18 or older</button><button class="ghost" style="width:100%;margin-top:10px" onclick="vmClose()">No, go back</button><div class="vmNote"></div>';show('vmOv',1);return}
  $('vmBody').innerHTML='<div style="font-size:60px">💞</div><div class="vmH">Vybe Match</div><p class="vmP">How are you feeling right now?<br>We find someone who feels the same.</p><div class="vmG">'+VIBES.map(v=>'<button onclick="vmGo(\''+v[0]+'\')">'+v[1]+'<small>'+E(v[2])+'</small></button>').join('')+'</div><div class="vmNote">'+(ok?'':'By matching you agree to be kind. You can leave or block anyone at any time. Never share your phone number or money details with someone you just met.')+'</div>';
  show('vmOv',1)}
 function vmClose(){vmStop();show('vmOv',0)}
@@ -1660,13 +1672,13 @@ setInterval(function(){try{if(me&&$('live').classList.contains('active')&&!LV.fo
 setInterval(function(){try{if(me&&document.visibilityState==='visible'&&!$('live').classList.contains('active'))lvFetch()}catch(_){}},30000);
 
 /* v21 search, invite, legal */
-var LGT="<b>VYBRION Terms of Use</b><br><br>1. <b>Who can use it.</b> You must be at least 18 years old to create an account and use VYBRION. By signing up you confirm that you are 18 or older.<br><br>2. <b>Your account.</b> Keep your password private. You are responsible for what happens on your account. One person, one account. Do not pretend to be someone else.<br><br>3. <b>Your content.</b> You own what you post. By posting you allow VYBRION to show it to the people you share it with. Only post things you have the right to share.<br><br>4. <b>Not allowed.</b> Sexual content involving children, nudity or sexual content, violence or threats, hate or harassment, scams and fake offers, illegal goods, spam, and sharing other people's private details. Posts that break these rules can be removed and accounts suspended or banned.<br><br>5. <b>Reports and blocking.</b> Use Report on any post or profile, and Block to stop someone contacting you. The admin reviews reports.<br><br>6. <b>Payments.</b> Verified badges, VIP, promotions and coin purchases are paid manually by M-Pesa and approved by the admin after the payment is checked. Send the M-Pesa code exactly as shown. Payments are not refundable unless the admin made a mistake.<br><br>7. <b>Marketplace and meetings.</b> People trade and meet at their own risk. VYBRION does not guarantee any seller, buyer or event. Meet in public places.<br><br>8. <b>Live rooms.</b> Video and voice calls go directly between the phones in the room (peer to peer), so people in the call can see each other's network address. Only invite people you trust.<br><br>9. <b>The service.</b> VYBRION is provided as it is. We may change it or stop features. We are not responsible for losses caused by things outside our control.<br><br>10. <b>Ending your account.</b> You can delete your account in your profile. We can suspend accounts that break these Terms.",LGP="<b>VYBRION Privacy</b><br><br><b>What we keep.</b> Your email, username, name, profile photo and bio; what you post (text, photos, videos, Pulses); your messages and comments; who you follow; your likes and reactions; your Moments and Live rooms; and a simple \"online now\" time while the app is open.<br><br><b>Who sees what.</b> Posts and profiles are visible to signed-in VYBRION users. Chats are only visible to the people in them. Moments and Live rooms are only visible to the people invited. You can hide your online status: tap your Aura orb in Reels and switch \"Online glow\" off.<br><br><b>Where it is stored.</b> Your data is stored with Google Firebase. Videos are stored with Cloudinary. Calls connect phones directly to each other, with Google STUN servers helping them find each other. These services process data to run VYBRION.<br><br><b>What we do not do.</b> We do not sell your data and we do not show third-party ads based on it. Your password is handled by Firebase and is never visible to us.<br><br><b>On your phone.</b> We save a few settings in your browser, such as theme, language and your mood choices.<br><br><b>Deleting.</b> You can delete your account in your profile. This removes your profile, posts and username. Messages you sent may stay visible to the other person in their chat.<br><br><b>Safety.</b> Do not share your password or M-Pesa PIN with anyone. VYBRION will never ask for your PIN.<br><br><b>Questions.</b> Send a message to the VYBRION admin inside the app.";
-var LGC="<b>VYBRION Community Rules</b><br><br>1. <b>Be kind.</b> No bullying, hate, threats or harassment.<br><br>2. <b>Keep it safe.</b> No sexual content involving minors, ever. No nudity or graphic violence.<br><br>3. <b>Be real.</b> No fake accounts, scams, or pretending to be someone else.<br><br>4. <b>Protect privacy.</b> Do not share other people's photos, phone numbers or addresses without permission.<br><br>5. <b>Money safety.</b> Never send money to someone you only met in the app. VYBRION staff will never ask for your password.<br><br>6. <b>Vybe Match.</b> VYBRION is for adults 18+. You can leave, report or block at any moment.<br><br>7. <b>Consequences.</b> We may remove content or suspend accounts that break these rules. Use 🚩 Report to tell us.";
+var LGT="<b>Zuvia Terms of Use</b><br><br>1. <b>Who can use it.</b> You must be at least 18 years old to create an account and use Zuvia. By signing up you confirm that you are 18 or older.<br><br>2. <b>Your account.</b> Keep your password private. You are responsible for what happens on your account. One person, one account. Do not pretend to be someone else.<br><br>3. <b>Your content.</b> You own what you post. By posting you allow Zuvia to show it to the people you share it with. Only post things you have the right to share.<br><br>4. <b>Not allowed.</b> Sexual content involving children, nudity or sexual content, violence or threats, hate or harassment, scams and fake offers, illegal goods, spam, and sharing other people's private details. Posts that break these rules can be removed and accounts suspended or banned.<br><br>5. <b>Reports and blocking.</b> Use Report on any post or profile, and Block to stop someone contacting you. The admin reviews reports.<br><br>6. <b>Payments.</b> Verified badges, VIP, promotions and coin purchases are paid manually by M-Pesa and approved by the admin after the payment is checked. Send the M-Pesa code exactly as shown. Payments are not refundable unless the admin made a mistake.<br><br>7. <b>Marketplace and meetings.</b> People trade and meet at their own risk. Zuvia does not guarantee any seller, buyer or event. Meet in public places.<br><br>8. <b>Live rooms.</b> Video and voice calls go directly between the phones in the room (peer to peer), so people in the call can see each other's network address. Only invite people you trust.<br><br>9. <b>The service.</b> Zuvia is provided as it is. We may change it or stop features. We are not responsible for losses caused by things outside our control.<br><br>10. <b>Ending your account.</b> You can delete your account in your profile. We can suspend accounts that break these Terms.",LGP="<b>Zuvia Privacy</b><br><br><b>What we keep.</b> Your email, username, name, profile photo and bio; what you post (text, photos, videos, Pulses); your messages and comments; who you follow; your likes and reactions; your Moments and Live rooms; and a simple \"online now\" time while the app is open.<br><br><b>Who sees what.</b> Posts and profiles are visible to signed-in Zuvia users. Chats are only visible to the people in them. Moments and Live rooms are only visible to the people invited. You can hide your online status: tap your Aura orb in Reels and switch \"Online glow\" off.<br><br><b>Where it is stored.</b> Your data is stored with Google Firebase. Videos are stored with Cloudinary. Calls connect phones directly to each other, with Google STUN servers helping them find each other. These services process data to run Zuvia.<br><br><b>What we do not do.</b> We do not sell your data and we do not show third-party ads based on it. Your password is handled by Firebase and is never visible to us.<br><br><b>On your phone.</b> We save a few settings in your browser, such as theme, language and your mood choices.<br><br><b>Deleting.</b> You can delete your account in your profile. This removes your profile, posts and username. Messages you sent may stay visible to the other person in their chat.<br><br><b>Safety.</b> Do not share your password or M-Pesa PIN with anyone. Zuvia will never ask for your PIN.<br><br><b>Questions.</b> Send a message to the Zuvia admin inside the app.";
+var LGC="<b>Zuvia Community Rules</b><br><br>1. <b>Be kind.</b> No bullying, hate, threats or harassment.<br><br>2. <b>Keep it safe.</b> No sexual content involving minors, ever. No nudity or graphic violence.<br><br>3. <b>Be real.</b> No fake accounts, scams, or pretending to be someone else.<br><br>4. <b>Protect privacy.</b> Do not share other people's photos, phone numbers or addresses without permission.<br><br>5. <b>Money safety.</b> Never send money to someone you only met in the app. Zuvia staff will never ask for your password.<br><br>6. <b>Vybe Match.</b> Zuvia is for adults 18+. You can leave, report or block at any moment.<br><br>7. <b>Consequences.</b> We may remove content or suspend accounts that break these rules. Use 🚩 Report to tell us.";
 function legal(k){$('lgT').textContent=k==='t'?'📜 Terms':k==='c'?'🤝 Community rules':'🔒 Privacy';$('lgB').innerHTML=k==='t'?LGT:k==='c'?LGC:LGP;show('legal',1)}
 function psFind(n){const q=(($('psQ'+n)||{}).value||'').trim().toLowerCase().replace(/^@/,''),r=$('psR'+n);if(!r)return;if(!q){r.innerHTML='';return}
  const L=ent('u_').map(x=>x[1]).filter(p=>p&&p.u&&!blocked(p.u)&&((p.u||'').toLowerCase().includes(q)||(p.name||'').toLowerCase().includes(q))).sort((a,b)=>{const sa=(a.u.toLowerCase().startsWith(q)||(a.name||'').toLowerCase().startsWith(q))?0:1,sb=(b.u.toLowerCase().startsWith(q)||(b.name||'').toLowerCase().startsWith(q))?0:1;return sa-sb||a.u.localeCompare(b.u)}).slice(0,20);
  const G=ent('g_').filter(([k,o])=>o&&o.name&&String(o.name).toLowerCase().includes(q)).slice(0,8),gH=G.length?'<div class="small" style="margin:8px 0 2px">Groups</div>'+G.map(([k,o])=>{const g=k.slice(2),j=!!C['j_'+g+'_'+me.u];return `<div class="card psRow" onclick="go('groups')"><span style="font-size:24px">👥</span><div class="nm"><b>${E(o.name)}</b></div><button class="${j?'ghost':''}" onclick="event.stopPropagation();joinG('${g}');setTimeout(()=>psFind(${n}),80)">${j?'✓ Joined':'Join'}</button></div>`}).join(''):'';r.innerHTML=(L.length||G.length)?(L.map(p=>{const me_=p.u===me.u,f=!!C['f_'+me.u+'_'+p.u];return `<div class="card psRow" onclick="openProf('${E(p.u)}')">${av(p.u)}<div class="nm"><b>${E(p.name||p.u)}</b><div class="small">@${E(p.u)}${onlineU(p.u)?' · 🟢':''}</div></div>${me_?'':`<button class="${f?'ghost':''}" onclick="event.stopPropagation();follow('${E(p.u)}');setTimeout(()=>psFind(${n}),80)">${f?'✓':'＋'}</button><button class="ghost" onclick="event.stopPropagation();msgTo('${E(p.u)}')" aria-label="Message">💬</button>`}</div>`}).join('')+gH):'<div class="small" style="text-align:center;padding:10px">🔍 ✗</div>'}
-async function appInvite(){const url='https://uplinqtech-pixel.github.io/Uplinq-/',t='Join me on VYBRION 💙 Post a Pulse, watch Reels and go live with friends. Sign up and enter my username: '+me.u;try{if(navigator.share){await navigator.share({title:'VYBRION',text:t,url});return}}catch(e){if(e&&e.name==='AbortError')return}try{window.open('https://wa.me/?text='+encodeURIComponent(t+' '+url),'_blank','noopener')}catch(_){}}
+async function appInvite(){const url='https://uplinqtech-pixel.github.io/Uplinq-/',t='Join me on Zuvia 💙 Post a Pulse, watch Reels and go live with friends. Sign up and enter my username: '+me.u;try{if(navigator.share){await navigator.share({title:'Zuvia',text:t,url});return}}catch(e){if(e&&e.name==='AbortError')return}try{window.open('https://wa.me/?text='+encodeURIComponent(t+' '+url),'_blank','noopener')}catch(_){}}
 
 /* live streams (own broadcast), safety, stats */
 var MUT=null,MUTU='',KWR='',KWL=[];
@@ -1677,7 +1689,7 @@ function kwSave(){const v=(($('kwIn')||{}).value||'').slice(0,300);LS('kw_'+me.u
 function moreCard(){const mu=(function(){muted('');return MUT.slice()})();return `<div class="card"><h3>🙈 Safety</h3><div class="small">Hide posts and comments with these words (comma separated):</div><input id="kwIn" maxlength="300" placeholder="word1, word2" value="${E(LS('kw_'+me.u)||'')}"><button class="ghost" style="width:100%;margin-top:6px" onclick="kwSave()">Save</button>${mu.length?`<div class="small" style="margin-top:10px">🔇</div><div class="lvMem">${mu.map(u=>`<span onclick="muteU('${E(u)}')">@${E(u)} ✕</span>`).join('')}</div>`:''}<div class="row" style="margin-top:10px"><button class="ghost" onclick="myStats()">📊 My stats</button><button class="ghost" onclick="exportMe()">⬇ My data</button></div></div>`}
 function myStats(){const mine=ent('p_').filter(([t,p])=>p&&p.by===me.u&&!p._pl),ids=new Set(mine.map(x=>x[0])),sp=ent('l_').filter(([k,o])=>ids.has(o.p)).length,cm=ent('c_').filter(([k,o])=>ids.has(o.p)&&o.by!==me.u).length,fo=ent('f_').filter(([k,o])=>o.b===me.u).length,pu=ent('p_').filter(([t,p])=>p&&p.by===me.u&&p._pl).length,wk=mine.filter(([t,p])=>Date.now()-p.ts<6048e5).length;let best=null,bn=-1;mine.forEach(([t,p])=>{const n=ent('l_').filter(([k,o])=>o.p===t).length;if(n>bn){bn=n;best=p}});
  $('lgT').textContent='📊 My stats';$('lgB').innerHTML=`<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;text-align:center;font-size:15px"><div class="card"><div style="font-size:26px"><b>${mine.length}</b></div>📝 posts</div><div class="card"><div style="font-size:26px"><b>${sp}</b></div>⚡ sparks</div><div class="card"><div style="font-size:26px"><b>${cm}</b></div>💬 comments</div><div class="card"><div style="font-size:26px"><b>${fo}</b></div>👥 followers</div><div class="card"><div style="font-size:26px"><b>${wk}</b></div>📅 this week</div><div class="card"><div style="font-size:26px"><b>${pu}</b></div>💭 pulses</div></div>${best&&bn>0?`<div class="card" style="margin-top:10px">🏆 <b>${bn}</b> ⚡<br>${E((best.text||'').slice(0,90))}</div>`:''}`;show('legal',1)}
-function exportMe(){try{const o={app:'VYBRION',exported:new Date().toISOString(),profile:C['u_'+me.u]||{},posts:ent('p_').filter(([t,p])=>p&&p.by===me.u).map(x=>({id:x[0],...x[1]})),comments:ent('c_').filter(([k,c])=>c&&c.by===me.u).map(x=>({id:x[0],...x[1]})),following:ent('f_').filter(([k,f])=>f&&f.a===me.u).map(x=>x[1].b),sparks:ent('l_').filter(([k,l])=>l&&l.u===me.u).length};
+function exportMe(){try{const o={app:'Zuvia',exported:new Date().toISOString(),profile:C['u_'+me.u]||{},posts:ent('p_').filter(([t,p])=>p&&p.by===me.u).map(x=>({id:x[0],...x[1]})),comments:ent('c_').filter(([k,c])=>c&&c.by===me.u).map(x=>({id:x[0],...x[1]})),following:ent('f_').filter(([k,f])=>f&&f.a===me.u).map(x=>x[1].b),sparks:ent('l_').filter(([k,l])=>l&&l.u===me.u).length};
  const b=new Blob([JSON.stringify(o,null,1)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='vybrion-my-data.json';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1500);toast('⬇ Saved')}catch(e){toast('Could not export')}}
 /* streams */
 function ytId(x){x=(x||'').trim();if(/^[A-Za-z0-9_-]{11}$/.test(x))return x;let m='';try{const u=new URL(/^https?:/i.test(x)?x:'https://'+x),h=u.hostname.replace(/^www\.|^m\./,'');if(h==='youtu.be')m=u.pathname.slice(1).split('/')[0];else if(/^(music\.)?youtube(-nocookie)?\.com$/.test(h))m=u.searchParams.get('v')||((u.pathname.match(/^\/(live|embed|shorts|v)\/([^/?#]+)/)||[])[2]||'')}catch(e){return ''}return /^[A-Za-z0-9_-]{11}$/.test(m)?m:''}
@@ -1746,9 +1758,9 @@ function ibUnread(){const m=ibMap(),b=ibBase(),last={},n={};convo().forEach(x=>{
 function ibBadge(){if(!me)return 0;const u=ibUnread(),t=Object.values(u.n).reduce((a,c)=>a+c,0),b=$('ibBadge');if(b){b.textContent=t>99?'99+':(t||'');b.style.display=t?'inline-block':'none'}return t}
 (function(){var o=window.openChat;window.openChat=function(u){o.apply(this,arguments);if(chatWith)ibRead(chatWith)}})();
 function inboxHome(force){const b=$('ibBox');if(!b||!me)return;if(busy(b))return;const u=ibUnread(),all=pulseList(),first=E((me.name||me.u).split(' ')[0]);
- const seen=new Set([me.u]),circ=[`<button class="phC mine" onclick="pulseNew()" aria-label="New vibe"><div class="phR" style="--a:#2878FF;--b:#00D9F5">${av(me.u)}<em>＋</em></div><span>${first}</span></button>`];
+ const seen=new Set([me.u]),circ=[`<button class="phC mine" onclick="pulseNew()" aria-label="New vibe"><div class="phR" style="--a:#4F6BFF;--b:#FF7A59">${av(me.u)}<em>＋</em></div><span>${first}</span></button>`];
  all.forEach(([t,p])=>{if(seen.has(p.by))return;seen.add(p.by);const v=vInfo(p._pl);circ.push(`<button class="phC" onclick="pulseOpen('${t}')"><div class="phR" style="--a:hsl(${v[3]},90%,60%);--b:hsl(${(v[3]+10)%360},90%,55%)">${av(p.by)}<em>${v[1]}</em></div><span>${E(p.by)}</span></button>`)});
- Object.keys(ONL||{}).filter(x=>onlineU(x)&&!seen.has(x)).slice(0,14).forEach(x=>{seen.add(x);circ.push(`<button class="phC" onclick="msgTo('${E(x)}')"><div class="phR" style="--a:#34d399;--b:#00D9F5">${av(x)}</div><span>${E(x)}</span></button>`)});
+ Object.keys(ONL||{}).filter(x=>onlineU(x)&&!seen.has(x)).slice(0,14).forEach(x=>{seen.add(x);circ.push(`<button class="phC" onclick="msgTo('${E(x)}')"><div class="phR" style="--a:#34d399;--b:#FF7A59">${av(x)}</div><span>${E(x)}</span></button>`)});
  const rooms=LV.list.filter(r=>['host','in'].includes(lvSt(r))).slice(0,4).map(r=>`<div class="ibRow" onclick="go('live');lvOpen('${r.id}')"><div class="ibIc">${r.meta.mode==='video'?'🎥':'🎙'}</div><div class="ibMid"><b>${E(r.meta.title)}</b><div class="ibLast">🔴 Live · 👥 ${Object.values(r.members).filter(x=>x.st==='host'||x.st==='in').length}</div></div></div>`).join('');
  const strm=(LV.streams||[]).slice(0,2).map(s=>`<div class="ibRow" onclick="go('live');stOpen('${s.id}')"><div class="ibIc">📡</div><div class="ibMid"><b>${E(s.title)}</b><div class="ibLast"><span class="stLive">LIVE</span> @${E(s.by)}</div></div></div>`).join('');
  const convs=Object.keys(u.last).sort((a,c)=>u.last[c].ts-u.last[a].ts).map(o=>{const m=u.last[o],txt=m.text?mClean(m.text).slice(0,70):(m.aud?'🎤 Voice message':m.vid?'🎥 Video':'📷 Photo'),n=u.n[o]||0;return `<div class="ibRow" onclick="openChat('${E(o)}')">${av(o)}<div class="ibMid"><b>${E(U(o).name||o)}</b><div class="ibLast${n?' un':''}">${m.from===me.u?'✓ ':''}${E(txt)}</div></div><div class="ibEnd"><span>${ago(m.ts)}</span>${n?`<em>${n>99?'99+':n}</em>`:''}</div></div>`}).join('');
@@ -1758,7 +1770,7 @@ function inboxHome(force){const b=$('ibBox');if(!b||!me)return;if(busy(b))return
  const cOn=[];{const sn=new Set([me.u]);Object.keys(ONL||{}).filter(x=>onlineU(x)&&!sn.has(x)).forEach(x=>{sn.add(x);cOn.push(x)});Object.keys(u.last).sort((a,c)=>u.last[c].ts-u.last[a].ts).forEach(x=>{if(!sn.has(x)){sn.add(x);cOn.push(x)}})}
  const onH=cOn.slice(0,16).map(x=>`<button class="phC chO" onclick="msgTo('${E(x)}')"><div class="chAv">${av(x)}${onlineU(x)?'<i></i>':''}</div><span>${E((U(x).name||x).slice(0,9))}</span></button>`).join('');
  const heroH=`<div class="chMood"><span>How are you feeling?</span><div>${VIBES.map(v=>`<button onclick="vmGo2('${v[0]}')" aria-label="${E(v[2])}">${v[1]}</button>`).join('')}</div></div>`;
- const html=`${hStoriesHtml()}${gsHtml()}${heroH}${onH?'<div class="chOn">'+onH+'</div>':''}${convs?'<div class="chH">Messages</div>':''}${convs}${empty}${liveRow}${pplH}`;
+ const onO=onH&&cOn.some(x=>onlineU(x));const html=`${hStoriesHtml()}${onO?'<div class="chOn">'+cOn.filter(x=>onlineU(x)).slice(0,16).map(x=>`<button class="phC chO" onclick="msgTo('${E(x)}')"><div class="chAv">${av(x)}<i></i></div><span>${E((U(x).name||x).slice(0,9))}</span></button>`).join('')+'</div>':''}${gsHtml()}${convs}${empty}${liveRow}${pplH}`;
  ibBadge();if(!force&&IBH===html)return;IBH=html;b.innerHTML=html}
 var IBH='';
 (function(){var o=window.draw;window.draw=function(){o.apply(this,arguments);try{if(me){ibBadge();if($('inbox').classList.contains('active'))inboxHome()}}catch(_){}}})();
@@ -1775,7 +1787,7 @@ let rlDw={t:'',n:0};
 setInterval(()=>{try{if(!me||!$('reels').classList.contains('active'))return;const c=document.querySelector('#rlBox .reel.cur');if(!c)return;const t=c.dataset.t;if(rlDw.t!==t){rlDw={t,n:0}}else if(++rlDw.n===2)rlMark(t)}catch(_){}},1000);
 document.addEventListener('pointerdown',e=>{const v=e.target&&e.target.closest&&e.target.closest('#rlBox .reel video');if(!v)return;clearTimeout(rlHoldTm);rlHoldTm=setTimeout(()=>{rlHeld=1;rlHoldT=Date.now();v.playbackRate=2;const b=$('rl2x');if(b)b.style.display='block';try{navigator.vibrate&&navigator.vibrate(12)}catch(_){}},380)},true);
 ['pointerup','pointercancel','pointerleave'].forEach(n=>document.addEventListener(n,()=>{clearTimeout(rlHoldTm);if(rlHeld){rlHeld=0;rlHoldT=Date.now();document.querySelectorAll('#rlBox video').forEach(v=>v.playbackRate=1);const b=$('rl2x');if(b)b.style.display='none'}},true));
-async function rlShare(t){const p=C[t]||{},txt=((p.text||'').slice(0,80)||'Watch this Vybe')+' — on VYBRION',u=location.origin+location.pathname;try{if(navigator.share){await navigator.share({title:'VYBRION',text:txt,url:u})}else if(navigator.clipboard){await navigator.clipboard.writeText(txt+' '+u);toast('Link copied')}else toast('Copy: '+u)}catch(_){}}
+async function rlShare(t){const p=C[t]||{},txt=((p.text||'').slice(0,80)||'Watch this Vybe')+' — on Zuvia',u=location.origin+location.pathname;try{if(navigator.share){await navigator.share({title:'Zuvia',text:txt,url:u})}else if(navigator.clipboard){await navigator.clipboard.writeText(txt+' '+u);toast('Link copied')}else toast('Copy: '+u)}catch(_){}}
 function rlCoachMaybe(){try{if(LS('rlCoach')||/nosplash/.test(location.search))return;setTimeout(()=>{if(me&&$('reels').classList.contains('active')&&!LS('rlCoach')){$('rlCoach').style.display='grid'}},2500)}catch(_){}}
 function rlCoachOk(){try{LS('rlCoach','1')}catch(_){}$('rlCoach').style.display='none'}
 (function(){const d=document.createElement('div');d.id='rl2x';d.textContent='2× ⏩';document.body.appendChild(d);})();
@@ -1827,16 +1839,17 @@ function crPaint(){try{
 /* ---- M40 menu: settings & account ---- */
 function mnRow(i,t,d,f,c){return '<div class="card top mnRow '+(c||'')+'" onclick="'+f+'"><div style="font-size:24px;flex:none;width:34px;text-align:center">'+i+'</div><div style="flex:1"><b>'+t+'</b>'+(d?'<div class="small">'+d+'</div>':'')+'</div><span class="small" style="flex:none">›</span></div>'}
 function menuHtml(){const r=U(me.u);
- return '<div class="card top mnRow" onclick="openProf(\''+me.u+'\')">'+av(me.u)+'<div style="flex:1"><b>'+E(r.name||me.u)+'</b><div class="small">@'+me.u+' · View and edit your profile</div></div><span class="small">›</span></div>'
- +'<div class="crSec">Account</div>'
- +mnRow('🔁','Switch account','Sign in with a different account','switchAcct()')
- +mnRow('🚪','Sign out','','signOut()')
- +mnRow('🗑️',delArm?'Tap again to permanently delete':'Delete my account','Removes your posts and data for good','delAcct()','mnDanger')
- +'<div class="crSec">Wallet</div>'
- +mnRow('💰','Rewards and coins','Earn, buy coins, cash out',"go('earn')")
- +mnRow('🛍️','Shop','Themes, frames and stickers',"mfun('shop','rew')")
- +mnRow('🚀','Goals','Team up and finish goals',"mfun('mission','rew')")
- +'<div class="crSec">Settings and help</div>'+settingsCard()}
+ return '<h2 style="margin:4px 0 10px">Settings</h2><div class="card top mnRow" onclick="openProf(\''+me.u+'\')">'+av(me.u)+'<div style="flex:1"><b>'+E(r.name||me.u)+'</b><div class="small">@'+me.u+' · View and edit your profile</div></div><span class="small">›</span></div>'
+ +mnRow('⚙️','Preferences','Theme, language, notifications',"setSub('sPref')")
+ +mnRow('🔒','Privacy and safety','Who sees what, blocked people',"setSub('sPriv')")
+ +mnRow('💰','Wallet and rewards','Coins, shop, goals, saved',"setSub('sWal')")
+ +mnRow('👤','Account','Switch account, sign out, delete',"setSub('sAcc')")}
+function setSub(v){mv=v;mfrom='menu';draw()}
+function subHtml(v){const bk='<button class="ghost btn-s" onclick="mv=\'menu\';mfrom=\'chip\';draw()">← Settings</button>';
+ if(v==='sPref')return bk+settingsCard();
+ if(v==='sPriv')return bk+privCard();
+ if(v==='sWal')return bk+mnRow('💰','Rewards and coins','Earn, buy coins, cash out',"go('earn')")+mnRow('🛍️','Shop','Themes, frames and stickers',"mfun('shop','rew')")+mnRow('🚀','Goals','Team up and finish goals',"mfun('mission','rew')")+mnRow('🔖','Saved posts','Posts you bookmarked',"mfun('saved','sv')");
+ return bk+mnRow('🔁','Switch account','Sign in with a different account','switchAcct()')+mnRow('🚪','Sign out','','signOut()')+mnRow('🗑️',delArm?'Tap again to permanently delete':'Delete my account','Removes your posts and data for good','delAcct()','mnDanger')}
 function switchAcct(){if(!confirm('Sign out and use a different account?'))return;signOut();setTimeout(()=>{try{retOther()}catch(_){}},60)}
 
 /* ---- M42: one profile page, download, memory-safe reels ---- */
@@ -1858,7 +1871,7 @@ function reconnectUi(t){
  if(document.getElementById('rcn'))return;
  let n=0;try{n=+sessionStorage.getItem('vy_rc')||0}catch(_){}
  const d=document.createElement('div');d.id='rcn';
- d.innerHTML='<div class="sp"></div><b style="font-size:18px">'+(t||'Reconnecting…')+'</b><div class="small" style="max-width:260px">Your account is safe. The network is slow, so VYBRION is still loading.</div><button onclick="rcnGo()">Try again</button><button class="ghost" onclick="rcnOther()">Use another account</button>';
+ d.innerHTML='<div class="sp"></div><b style="font-size:18px">'+(t||'Reconnecting…')+'</b><div class="small" style="max-width:260px">Your account is safe. The network is slow, so Zuvia is still loading.</div><button onclick="rcnGo()">Try again</button><button class="ghost" onclick="rcnOther()">Use another account</button>';
  document.body.appendChild(d);
  if(n<4){try{sessionStorage.setItem('vy_rc',String(n+1))}catch(_){}setTimeout(()=>{if(document.getElementById('rcn')&&!me&&!beginning)location.reload()},20000)}}
 function rcnGo(){location.reload()}
@@ -1991,7 +2004,7 @@ function hListHtml(){const fol=new Set(ent('f_').filter(([k,o])=>o.a===me.u).map
  const L=(hfMode==='fol'?posts(p=>p.by===me.u||fol.has(p.by)):ranked(fol).filter(([t,p])=>p&&!vOk(p.vid)&&(p.by===me.u||fol.has(p.by)))).slice(0,40);
  if(!L.length&&hfLoading())return hfSkel();
  return adsHtml()+chalHtml()+(L.map(([t,p])=>pcard(t,p)).join('')||'<div class="card muted" style="text-align:center">'+(hfMode==='fol'?'Follow people to see their posts here.':'Your feed fills up with people you follow.')+'<div class="dcRow" style="margin-top:10px;text-align:left">'+dcPeople().slice(0,5).map(o=>`<div class="dcCard"><div onclick="openProf('${E(o.u)}')">${av(o.u)}<b>${E((U(o.u).name||o.u).slice(0,14))}</b><small>${E(o.why)}</small></div><button class="btn-s" onclick="follow('${E(o.u)}');setTimeout(draw,150)">＋ Follow</button></div>`).join('')+'</div></div>')}
-function dcFeed(){return prHtml()+`<div class="hcb"><div class="hcbT" onclick="crt('text')">${av(me.u)}<span>What's on your mind?</span></div><button onclick="crt('photo')" aria-label="Photo">📷</button><button onclick="crt('video')" aria-label="Reel">🎬</button></div><div class="hfTabs"><button class="${hfMode==='you'?'on':''}" onclick="hfSet('you')">For You</button><button class="${hfMode==='fol'?'on':''}" onclick="hfSet('fol')">Following</button></div>`+hListHtml()}
+function dcFeed(){hfMode='fol';return prHtml()+hListHtml()}
 function drawHFeed(){}
 function drawNavAv(){const e=$('navAv');if(!e||!me)return;const p=safeImg((C['u_'+me.u]||me).photo);e.innerHTML=p?'<img class="navAv" src="'+p+'">':'👤'}
 
@@ -2012,16 +2025,16 @@ function dcPeople(){const fol=new Set(ent('f_').filter(([k,o])=>o.a===me.u).map(
  ent('f_').forEach(([k,o])=>{fc[o.b]=(fc[o.b]||0)+1;if(fol.has(o.a)&&o.a!==me.u&&!fol.has(o.b)&&o.b!==me.u&&!via[o.b])via[o.b]=o.a});
  ent('p_').forEach(([t,p])=>{if(p&&p.by)pc[p.by]=(pc[p.by]||0)+1});
  const my=(U(me.u)||{}).cty,pool=new Set(Object.keys(pc).concat(Object.keys(fc),ent('u_').map(x=>x[1]&&x[1].u)));
- return [...pool].filter(u=>u&&u!==me.u&&!fol.has(u)&&!blocked(u)&&/^[a-z0-9_]{3,20}$/.test(u)).map(u=>{const c=(U(u)||{}).cty;let sc=(via[u]?3:0)+(my&&c===my?2:0)+Math.min(pc[u]||0,5)+Math.min(fc[u]||0,5),why=via[u]?'Followed by '+via[u]:(my&&c===my?cflag(c)+' From your country':(pc[u]?'Active on VYBRION':'New here'));return{u,sc,why}}).sort((a,b)=>b.sc-a.sc||a.u.localeCompare(b.u)).slice(0,10)}
+ return [...pool].filter(u=>u&&u!==me.u&&!fol.has(u)&&!blocked(u)&&/^[a-z0-9_]{3,20}$/.test(u)).map(u=>{const c=(U(u)||{}).cty;let sc=(via[u]?3:0)+(my&&c===my?2:0)+Math.min(pc[u]||0,5)+Math.min(fc[u]||0,5),why=via[u]?'Followed by '+via[u]:(my&&c===my?cflag(c)+' From your country':(pc[u]?'Active on Zuvia':'New here'));return{u,sc,why}}).sort((a,b)=>b.sc-a.sc||a.u.localeCompare(b.u)).slice(0,10)}
 function dcHtml(){FRC=frSet();const fol=new Set(ent('f_').filter(([k,o])=>o.a===me.u).map(([k,o])=>o.b)),pp=dcPeople();
  const gs=ent('g_').filter(([k,o])=>o&&o.name&&!C['j_'+k.slice(2)+'_'+me.u]).slice(0,6);
  const ps=posts(p=>p.by!==me.u&&!fol.has(p.by)).slice(0,12);
  return dcChips()+(dcF==='feed'?dcFeed():dcF==='creators'?creatorsHtml():dcF==='world'?ctyHtml():dcF==='skills'?skillsHtml():dcF==='watch'?watchHtml():dcAll())}
 function dcAll(){const fol=new Set(ent('f_').filter(([k,o])=>o.a===me.u).map(([k,o])=>o.b)),pp=dcPeople(),gs=ent('g_').filter(([k,o])=>o&&o.name&&!C['j_'+k.slice(2)+'_'+me.u]).slice(0,6),ps=posts(p=>p.by!==me.u&&!fol.has(p.by)).slice(0,12);
- return (trendHtml()||'')
- +'<h3>People to follow</h3><button class="ghost btn-s" onclick="mfun(\'connect\',\'ppl\')">🤝 Find people like you</button>'+(pp.length?'<div class="dcRow">'+pp.map(o=>`<div class="dcCard"><div onclick="openProf('${E(o.u)}')">${av(o.u)}<b>${E((U(o.u).name||o.u).slice(0,14))}</b><small>${E(o.why)}</small></div><button class="btn-s" onclick="follow('${E(o.u)}');setTimeout(drawEx,120)">＋ Follow</button></div>`).join('')+'</div>':'<div class="card muted">You follow everyone here. Invite friends to grow the circle!</div>')
- +'<h3>Groups to join</h3>'+(gs.length?gs.map(([k,o])=>{const g=k.slice(2),n=ent('j_').filter(([x,y])=>y.g===g).length;return `<div class="card psRow" onclick="go('groups')"><span style="font-size:24px">👥</span><div class="nm"><b>${E(o.name)}</b><div class="small">${n} member${n===1?'':'s'}</div></div><button class="btn-s" onclick="event.stopPropagation();joinG('${g}');setTimeout(drawEx,120)">Join</button></div>`}).join(''):'<div class="card muted">No new groups. Start one from ＋ Create.</div>')
- +'<h3>From people you do not follow yet</h3>'+(ps.map(([t,p])=>pcard(t,p)).join('')||'<div class="card muted">Nothing new yet. Check back soon.</div>')}
+ return dcTiles()
+ +(pp.length?'<h3>People to follow</h3><div class="dcRow">'+pp.slice(0,8).map(o=>`<div class="dcCard"><div onclick="openProf('${E(o.u)}')">${av(o.u)}<b>${E((U(o.u).name||o.u).slice(0,14))}</b><small>${E(o.why)}</small></div><button class="btn-s" onclick="follow('${E(o.u)}');setTimeout(drawEx,120)">＋ Follow</button></div>`).join('')+'</div>':'')
+ +(gs.length?'<h3>Groups to join</h3>'+gs.slice(0,3).map(([k,o])=>{const g=k.slice(2),n=ent('j_').filter(([x,y])=>y.g===g).length;return `<div class="card psRow" onclick="go('groups')"><span style="font-size:24px">👥</span><div class="nm"><b>${E(o.name)}</b><div class="small">${n} member${n===1?'':'s'}</div></div><button class="btn-s" onclick="event.stopPropagation();joinG('${g}');setTimeout(drawEx,120)">Join</button></div>`}).join(''):'')
+ +'<h3>Trending</h3>'+(ps.map(([t,p])=>pcard(t,p)).join('')||'<div class="card muted">Nothing new yet. Check back soon.</div>')}
 
 /* ---- M55: Getting started (first-run guidance) ---- */
 function gsLS(k,v){try{if(v===undefined)return localStorage.getItem('vy_'+k+'_'+me.u);localStorage.setItem('vy_'+k+'_'+me.u,v)}catch(_){return null}}
@@ -2036,7 +2049,7 @@ function gsItems(){const fol=ent('f_').filter(([k,o])=>o.a===me.u).length,pr=U(m
  ['💌','Invite a friend',gsLS('inv')==='1',"gsLS('inv','1');appInvite();setTimeout(draw,600)"]]}
 function gsHtml(){if(gsLS('gsx')==='1')return '';
  const L=gsItems(),n=L.filter(x=>x[2]).length;if(n===L.length)return '';
- return `<div class="gsC"><div class="gsH"><b>Get started</b><span>${n} of ${L.length}</span><button aria-label="Hide" onclick="gsLS('gsx','1');draw()">✕</button></div><div class="gsBar"><i style="width:${Math.round(n/L.length*100)}%"></i></div>`+L.filter(x=>!x[2]).slice(0,3).map(x=>`<button class="gsR" onclick="${x[3]}"><span>${x[0]}</span>${x[1]}<em>›</em></button>`).join('')+'</div>'}
+ const x=L.find(y=>!y[2]);return `<div class="gsC gsS"><button class="gsR" onclick="${x[3]}"><span>${x[0]}</span>${x[1]}<em>${n} of ${L.length} ›</em></button><button class="gsX" aria-label="Hide" onclick="gsLS('gsx','1');draw()">✕</button></div>`}
 
 /* ---- M56: saved posts, profile tally ---- */
 function savedHtml(){const ids=hSaved();ids.forEach(t=>{if(!C[t])ask(t)});FRC=frSet();const L=ids.filter(t=>C[t]&&canSee(C[t]));
@@ -2066,6 +2079,7 @@ document.addEventListener('input',e=>{try{if(e.target&&e.target.id==='pText'&&me
 /* ---- M59: Discover is one screen; filters open in place ---- */
 let dcF='';
 function dcSet(f){dcF=f;ctySel='';draw()}
-function dcChips(){const L=[['','✨ All'],['feed','🏠 Feed'],['creators','🌟 Creators'],['world','🌍 World'],['skills','🎓 Skills'],['watch','▶️ Watch']],G=[['groups','👥 Groups'],['m:events','🎉 Events'],['market','🛍️ Market'],['m:joy','🎮 Play']];
- return '<div class="dcCh">'+L.map(x=>`<button class="${dcF===x[0]?'on':''}" onclick="dcSet('${x[0]}')">${x[1]}</button>`).join('')+G.map(x=>`<button onclick="chipTo('${x[0]}')">${x[1]}</button>`).join('')+'</div>'}
+function dcChips(){const L=[['','✨ For you'],['feed','👥 Following'],['creators','🌟 Creators'],['world','🌍 World'],['watch','▶️ Watch']];
+ return '<div class="dcCh">'+L.map(x=>`<button class="${dcF===x[0]?'on':''}" onclick="dcSet('${x[0]}')">${x[1]}</button>`).join('')+'</div>'}
+function dcTiles(){return '<div class="dcTl">'+[['groups','👥','Groups'],['m:events','🎉','Events'],['market','🛍️','Market'],['m:joy','🎮','Play']].map(x=>`<button onclick="chipTo('${x[0]}')"><span>${x[1]}</span>${x[2]}</button>`).join('')+'</div>'}
 </script></body></html>
