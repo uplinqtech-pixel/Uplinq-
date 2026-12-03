@@ -1,5 +1,5 @@
 /* Zuvia service worker: keeps Firebase code + the app on the phone so it opens fast on weak networks */
-const V='zuvia-v82';
+const V='zuvia-v83';
 self.addEventListener('install',e=>{self.skipWaiting()});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{
